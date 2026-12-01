@@ -145,8 +145,12 @@ compiler/VM criteria. The remaining native/host coverage boxes stay open.
       (11 targets, seeds, weekly workflow). 0.6.2 adds `session_apply`
       and `gs2_exec`, and a 4-minute run of all 13 found one GS1 parser
       timeout, fixed. Longer runs remain — leave #80 open.
-- [ ] macOS build and tests before a tag is published (#78). macOS stays
-      off the per-push CI.
+- [x] Require the release workflow's macOS build and tests to pass before
+      it publishes a new tag ([#105](https://github.com/squirelworks/seihai-core/pull/105)).
+      Per-push CI stays on Linux and Windows, as documented in the README.
+- [ ] Verify the macOS build uses `--locked` and link a successful macOS
+      release job for the first tagged commit after #105
+      ([#78](https://github.com/squirelworks/seihai-core/issues/78)).
 - [ ] Release notes per tag in `release-notes/`; tags only with the
       owner's go-ahead. After each tag, move consumers in one round so
       each lock file has one seihai-core.
