@@ -566,7 +566,9 @@ impl Builder {
         });
         self.op(Op::TypeArray);
         // A `temp.x` parameter is the place `temp.x` (TEMP, x, member
-        // access in the Preagonal baselines).
+        // access), matching the behaviour observed in our own black-box
+        // analysis (see Graal_analysis
+        // `npc-library/gs2-official-emit-spec-2026-11-26.md`).
         for p in f.params.iter().rev() {
             if p == "params" {
                 self.op(Op::Params);
@@ -682,8 +684,10 @@ impl Builder {
                 if target.index.is_empty() {
                     self.place(&target.name);
                 } else {
-                    // `a[i]++` (Preagonal probe): the element read
-                    // (`OP_ARRAY`), then `OP_INC` on it.
+                    // `a[i]++`: the element read (`OP_ARRAY`), then `OP_INC`
+                    // on it.
+                    // FLAG: prior open-compiler probe evidence for this form
+                    // is not covered by a Graal_analysis note.
                     let Some(dims) = self.element(target) else {
                         return;
                     };
@@ -924,12 +928,15 @@ impl Builder {
         self.patch(hole, after);
     }
 
-    /// `new T(name) { body }` as the Preagonal compiler's baselines encode
-    /// it (behaviour only): the name, `OP_INLINE_NEW`, three
+    /// `new T(name) { body }`: the name, `OP_INLINE_NEW`, three
     /// `OP_COPY_LAST_OP`, the type, `OP_CONV_TO_STRING`, `OP_NEW_OBJECT`,
     /// `OP_ASSIGN` (the name now holds the object), `OP_CONV_TO_OBJECT`,
     /// `OP_WITH` past the block, the body, `OP_WITHEND`, then
     /// `addcontrol(object)` on the object outside and `OP_INDEX_DEC`.
+    /// Named `new` / `OP_INLINE_NEW` match Graal_analysis
+    /// `npc-library/gs2-official-emit-spec-2026-11-26.md`.
+    /// FLAG: the surrounding block sequence (three `OP_COPY_LAST_OP`,
+    /// `addcontrol`) is not spelled out in that note.
     fn new_block(&mut self, ty: &str, name: Option<&Expr>, body: &[Stmt]) {
         let cache = std::mem::take(&mut self.cache);
         self.new_block_body(ty, name, body);
@@ -1032,11 +1039,13 @@ impl Builder {
         });
     }
 
-    /// `a = b = c = v` as in the Preagonal baselines: `a`, then each later
-    /// target and `OP_COPY_LAST_OP`, the value, and one `OP_ASSIGN` per
-    /// target (innermost first). With an element among the targets, the
-    /// later stores are values and the first a plain store (Seihai's form;
-    /// no probe).
+    /// `a = b = c = v`: `a`, then each later target and `OP_COPY_LAST_OP`,
+    /// the value, and one `OP_ASSIGN` per target (innermost first). With an
+    /// element among the targets, the later stores are values and the first
+    /// a plain store (Seihai's form).
+    /// FLAG: chained `=` encoding evidence is not covered by a Graal_analysis
+    /// note (nearby `OP_COPY_LAST_OP` + `OP_ASSIGN` shapes appear in
+    /// `npc-library/gs2-official-emit-spec-2026-11-26.md`, but not this form).
     fn chain(&mut self, targets: &[Var], value: &Expr) {
         if targets.iter().any(|t| !t.index.is_empty()) {
             let mut v = value.clone();
@@ -1064,8 +1073,10 @@ impl Builder {
 
     /// A store into a member or element of a value: the place, the value,
     /// `OP_ASSIGN` / `OP_ARRAY_ASSIGN`, as for a dotted name or `a[i]`
-    /// (Seihai's encoding, no fixture). `makevar("a.b") = v` (Preagonal
-    /// probe) is the name, `OP_MAKEVAR`, the value, `OP_ASSIGN`.
+    /// (Seihai's encoding, no fixture). `makevar("a.b") = v` is the name,
+    /// `OP_MAKEVAR`, the value, `OP_ASSIGN`, matching the behaviour
+    /// observed in our own black-box analysis (see Graal_analysis
+    /// `npc-library/gs2-official-emit-spec-2026-11-26.md`).
     fn set_part(&mut self, target: &Expr, value: &Expr) {
         match target {
             Expr::Member { .. } | Expr::DynMember { .. } | Expr::Call { .. } => {
@@ -1192,9 +1203,10 @@ impl Builder {
     }
 
     /// A value used as the object of a member or method: converted with
-    /// `OP_CONV_TO_OBJECT` unless it is a root (`this`, `player`, …), as
-    /// the Preagonal baselines do for dotted names, calls and members. An
-    /// array element (`players[i].x`) is used as `OP_ARRAY` left it, with
+    /// `OP_CONV_TO_OBJECT` unless it is a root (`this`, `player`, …),
+    /// matching the behaviour observed in our own black-box analysis (see
+    /// Graal_analysis `npc-library/gs2-official-emit-spec-2026-11-26.md`).
+    /// An array element (`players[i].x`) is used as `OP_ARRAY` left it, with
     /// no conversion (`members.gs2bc`).
     fn object(&mut self, obj: &Expr) {
         match obj {
@@ -1741,7 +1753,9 @@ impl Builder {
                 Kind::Number
             }
             Expr::Binary(op, a, b) => self.binary(*op, a, b),
-            // `5 & 3` is the two numbers and `OP_BWA` (Preagonal probe).
+            // Bitwise ops: the two operands and `OP_BWA` / `OP_BWO` / …;
+            // non-negative literal pairs fold (see Graal_analysis
+            // `npc-library/gs2-official-emit-spec-2026-11-26.md`).
             Expr::Bits(op, a, b) => {
                 self.numeric(a);
                 self.numeric(b);
@@ -1863,10 +1877,9 @@ impl Builder {
                 }
                 Kind::Other
             }
-            // `a[i][j]`: no conversion between the two reads in the
-            // Preagonal baselines.
+            // `a[i][j]`: official bodies convert the first read too (see
+            // Graal_analysis `npc-library/gs2-official-emit-spec-2026-11-26.md`).
             Expr::Index { obj, index } => {
-                // `a[i][j]`: official bodies convert the first read too.
                 self.value(obj);
                 self.op(Op::ConvToObject);
                 for i in index {
@@ -1876,8 +1889,11 @@ impl Builder {
                 Kind::Other
             }
             // `obj.(n)`: the object, the name as a string, member access.
-            // Seihai's form: the Preagonal output for `obj.(@n)` adds the
-            // name to the object as numbers.
+            // Seihai's form: pushes the name as text. Official bodies
+            // convert `@x` in `obj.(@x)` (see Graal_analysis
+            // `npc-library/gs2-official-emit-spec-2026-11-26.md`).
+            // FLAG: the contrasting "add the name as numbers" open-compiler
+            // observation is not covered by a Graal_analysis note.
             Expr::DynMember { obj, name } => {
                 self.dyn_owner(obj);
                 self.dyn_name(name);
@@ -1935,8 +1951,9 @@ impl Builder {
                 }
                 Kind::Other
             }
-            // `(@x).y` pushes x and `OP_CONV_TO_STRING` (Preagonal probe).
-            // GS2: `@x` is x as text (no conversion when it already is).
+            // `(@x).y` pushes x and `OP_CONV_TO_STRING`. GS2: `@x` is text
+            // (see Graal_analysis
+            // `npc-library/gs2-official-emit-spec-2026-11-26.md`).
             Expr::Text(e) if !self.gs1 => {
                 self.stringish(e);
                 Kind::String
@@ -1946,9 +1963,10 @@ impl Builder {
                 self.op(Op::ConvToString);
                 Kind::Other
             }
-            // `function (…) { … }` as a value (Preagonal probe): the
-            // function emitted where it stands and jumped over, then
-            // `this.<name>` as an object.
+            // `function (…) { … }` as a value: the function emitted where
+            // it stands and jumped over, then `this.<name>` as an object
+            // (see Graal_analysis
+            // `npc-library/gs2-official-emit-spec-2026-11-26.md`).
             Expr::Lambda { name, .. } => {
                 let Some(f) = self.lambdas.remove(&format!("public.{name}")) else {
                     self.err("a `function () { … }` value is used twice");
@@ -1967,9 +1985,11 @@ impl Builder {
                 self.op(Op::ConvToObject);
                 Kind::Other
             }
-            // `y = x++` (Preagonal probe): x, `OP_COPY_LAST_OP`,
-            // `OP_CONV_TO_FLOAT`, `OP_SWAP_LAST_OPS`, `OP_INC`,
-            // `OP_INDEX_DEC`, leaving the old number.
+            // `y = x++`: x, `OP_COPY_LAST_OP`, `OP_CONV_TO_FLOAT`,
+            // `OP_SWAP_LAST_OPS`, `OP_INC`, `OP_INDEX_DEC`, leaving the old
+            // number. Old-value conversion matches Graal_analysis
+            // `npc-library/gs2-official-emit-spec-2026-11-26.md`.
+            // FLAG: the exact op sequence is not spelled out in that note.
             Expr::PostStep { target, delta } => {
                 if !self.step_place(target) {
                     return Kind::Other;
@@ -1995,10 +2015,11 @@ impl Builder {
                 self.op(if *delta < 0.0 { Op::Dec } else { Op::Inc });
                 Kind::Number
             }
-            // `y = (x = 2)` (Preagonal probe): x, `OP_COPY_LAST_OP`, the
-            // value, `OP_ASSIGN`, leaving x. For `+=` and the others Seihai
-            // copies the place once more, so x is still there after the
-            // store (the Preagonal output does not, and leaves nothing).
+            // `y = (x = 2)`: x, `OP_COPY_LAST_OP`, the value, `OP_ASSIGN`,
+            // leaving x (see Graal_analysis
+            // `npc-library/gs2-official-emit-spec-2026-11-26.md`). For `+=`
+            // and the others Seihai copies the place once more, so x is
+            // still there after the store (gs2-parser leaves nothing).
             // GS2 `x = a[i] += v`: the element store, then the element read
             // again as the value.
             Expr::AssignValue { target, op, value }

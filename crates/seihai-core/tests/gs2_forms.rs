@@ -1,8 +1,8 @@
 //! GS2 forms the corpus surveys found in real 2007–2008 scripts, compiled to
-//! the op sequences that the Preagonal compiler (a port of gs2-parser) gives
-//! for small hand-written probes. That compiler is used as a black box only:
-//! no code is taken from it. Where Seihai departs from its output on purpose,
-//! the test says so.
+//! op sequences that match the behaviour observed in our own black-box
+//! analysis (see Graal_analysis
+//! `npc-library/gs2-official-emit-spec-2026-11-26.md`). Where Seihai departs
+//! from that output on purpose, the test says so.
 
 use seihai_core::scripting::gs2::compile::{self, CompileErrors};
 use seihai_core::scripting::gs2::Script;
