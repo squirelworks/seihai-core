@@ -4,6 +4,12 @@ on:
   push:
     branches: [main]
   pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
+
+# Keep main runs independent; a newer run supersedes only the same PR.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number) || format('run-{0}', github.run_id) }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   # Public IPv4 literals outside loopback / private / RFC 5737 (issue #81).
@@ -45,6 +51,8 @@ jobs:
           components: rustfmt, clippy
       - run: cargo build --workspace $FEATURES
       - run: cargo test --workspace --no-fail-fast $FEATURES
+        # Ready-for-review starts a full run under the existing job names.
+        if: github.event_name != 'pull_request' || !github.event.pull_request.draft
       - run: cargo fmt --all -- --check
         if: ${{ !cancelled() }}
       - run: cargo clippy --workspace --all-targets $FEATURES -- -D warnings
