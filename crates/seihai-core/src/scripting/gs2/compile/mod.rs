@@ -166,10 +166,11 @@ pub enum Quirk {
 
 impl Quirk {
     /// Whether strict mode accepts the quirk too. These are the spellings
-    /// both reference GS2 compilers (Preagonal and gs2-parser, run as black
-    /// boxes on one-quirk probes) accept and compile to the same bytes as
-    /// the clean spelling: the engine itself tolerates them. Strict mode
-    /// still reports each one as a warning.
+    /// both open reference GS2 compilers (run as black boxes on one-quirk
+    /// probes; see Graal_analysis
+    /// `npc-library/gs2-strict-probes-2026-11-13.md`) accept and compile to
+    /// the same bytes as the clean spelling: the engine itself tolerates
+    /// them. Strict mode still reports each one as a warning.
     pub fn tolerated(&self) -> bool {
         matches!(
             self,
