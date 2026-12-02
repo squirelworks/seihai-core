@@ -1,0 +1,6466 @@
+// PACK 04_synthetic_binary.npc.txt  synthetic-scripts=311
+
+// ===== synthetic/events/playerenters_003 =====
+// synthetic: true
+// header: NPC - 3 9
+// recovered-from-binary: false
+// body-hash: 88c17b15f9b7
+
+NPC - 3 9
+if (playerenters) {
+  this.n = 3;
+  this.tag = 0;
+  message syn-playerenters-3;
+} else {
+  this.other = 3;
+}
+NPCEND
+
+// ===== synthetic/events/playerenters_008 =====
+// synthetic: true
+// header: NPC - 8 24
+// recovered-from-binary: false
+// body-hash: fd5ea5d733a6
+
+NPC - 8 24
+if (playerenters) {
+  this.n = 8;
+  this.tag = 0;
+  message syn-playerenters-8;
+} else {
+  this.other = 8;
+}
+NPCEND
+
+// ===== synthetic/events/playerenters_013 =====
+// synthetic: true
+// header: NPC - 13 39
+// recovered-from-binary: false
+// body-hash: 8cd23211c07c
+
+NPC - 13 39
+if (playerenters) {
+  this.n = 13;
+  this.tag = 0;
+  message syn-playerenters-13;
+} else {
+  this.other = 13;
+}
+NPCEND
+
+// ===== synthetic/events/playerenters_018 =====
+// synthetic: true
+// header: NPC - 18 54
+// recovered-from-binary: false
+// body-hash: 886168e5da8e
+
+NPC - 18 54
+if (playerenters) {
+  this.n = 18;
+  this.tag = 0;
+  message syn-playerenters-18;
+} else {
+  this.other = 18;
+}
+NPCEND
+
+// ===== synthetic/events/playerenters_023 =====
+// synthetic: true
+// header: NPC - 23 5
+// recovered-from-binary: false
+// body-hash: 84cfb1792618
+
+NPC - 23 5
+if (playerenters) {
+  this.n = 23;
+  this.tag = 0;
+  message syn-playerenters-23;
+} else {
+  this.other = 23;
+}
+NPCEND
+
+// ===== synthetic/events/playerenters_028 =====
+// synthetic: true
+// header: NPC - 28 20
+// recovered-from-binary: false
+// body-hash: b9826a4211b5
+
+NPC - 28 20
+if (playerenters) {
+  this.n = 28;
+  this.tag = 0;
+  message syn-playerenters-28;
+} else {
+  this.other = 28;
+}
+NPCEND
+
+// ===== synthetic/events/playerenters_033 =====
+// synthetic: true
+// header: NPC - 33 35
+// recovered-from-binary: false
+// body-hash: 7d758c72e071
+
+NPC - 33 35
+if (playerenters) {
+  this.n = 33;
+  this.tag = 0;
+  message syn-playerenters-33;
+} else {
+  this.other = 33;
+}
+NPCEND
+
+// ===== synthetic/events/playerenters_038 =====
+// synthetic: true
+// header: NPC - 38 50
+// recovered-from-binary: false
+// body-hash: a557cece5f6d
+
+NPC - 38 50
+if (playerenters) {
+  this.n = 38;
+  this.tag = 0;
+  message syn-playerenters-38;
+} else {
+  this.other = 38;
+}
+NPCEND
+
+// ===== synthetic/events/playerleaves_003 =====
+// synthetic: true
+// header: NPC - 3 9
+// recovered-from-binary: false
+// body-hash: f55dc614c747
+
+NPC - 3 9
+if (playerleaves) {
+  this.n = 3;
+  this.tag = 1;
+  message syn-playerleaves-3;
+} else {
+  this.other = 3;
+}
+NPCEND
+
+// ===== synthetic/events/playerleaves_008 =====
+// synthetic: true
+// header: NPC - 8 24
+// recovered-from-binary: false
+// body-hash: ab33004211d2
+
+NPC - 8 24
+if (playerleaves) {
+  this.n = 8;
+  this.tag = 1;
+  message syn-playerleaves-8;
+} else {
+  this.other = 8;
+}
+NPCEND
+
+// ===== synthetic/events/playerleaves_013 =====
+// synthetic: true
+// header: NPC - 13 39
+// recovered-from-binary: false
+// body-hash: 77f7013761a8
+
+NPC - 13 39
+if (playerleaves) {
+  this.n = 13;
+  this.tag = 1;
+  message syn-playerleaves-13;
+} else {
+  this.other = 13;
+}
+NPCEND
+
+// ===== synthetic/events/playerleaves_018 =====
+// synthetic: true
+// header: NPC - 18 54
+// recovered-from-binary: false
+// body-hash: d2d72efd07c8
+
+NPC - 18 54
+if (playerleaves) {
+  this.n = 18;
+  this.tag = 1;
+  message syn-playerleaves-18;
+} else {
+  this.other = 18;
+}
+NPCEND
+
+// ===== synthetic/events/playerleaves_023 =====
+// synthetic: true
+// header: NPC - 23 5
+// recovered-from-binary: false
+// body-hash: 417170643a49
+
+NPC - 23 5
+if (playerleaves) {
+  this.n = 23;
+  this.tag = 1;
+  message syn-playerleaves-23;
+} else {
+  this.other = 23;
+}
+NPCEND
+
+// ===== synthetic/events/playerleaves_028 =====
+// synthetic: true
+// header: NPC - 28 20
+// recovered-from-binary: false
+// body-hash: db40cfccd97f
+
+NPC - 28 20
+if (playerleaves) {
+  this.n = 28;
+  this.tag = 1;
+  message syn-playerleaves-28;
+} else {
+  this.other = 28;
+}
+NPCEND
+
+// ===== synthetic/events/playerleaves_033 =====
+// synthetic: true
+// header: NPC - 33 35
+// recovered-from-binary: false
+// body-hash: c8119398e93f
+
+NPC - 33 35
+if (playerleaves) {
+  this.n = 33;
+  this.tag = 1;
+  message syn-playerleaves-33;
+} else {
+  this.other = 33;
+}
+NPCEND
+
+// ===== synthetic/events/playerleaves_038 =====
+// synthetic: true
+// header: NPC - 38 50
+// recovered-from-binary: false
+// body-hash: c23ec9be9540
+
+NPC - 38 50
+if (playerleaves) {
+  this.n = 38;
+  this.tag = 1;
+  message syn-playerleaves-38;
+} else {
+  this.other = 38;
+}
+NPCEND
+
+// ===== synthetic/events/created_003 =====
+// synthetic: true
+// header: NPC - 3 9
+// recovered-from-binary: false
+// body-hash: 723a01e70876
+
+NPC - 3 9
+if (created) {
+  this.n = 3;
+  this.tag = 2;
+  message syn-created-3;
+} else {
+  this.other = 3;
+}
+NPCEND
+
+// ===== synthetic/events/created_008 =====
+// synthetic: true
+// header: NPC - 8 24
+// recovered-from-binary: false
+// body-hash: 5db942e5acc1
+
+NPC - 8 24
+if (created) {
+  this.n = 8;
+  this.tag = 2;
+  message syn-created-8;
+} else {
+  this.other = 8;
+}
+NPCEND
+
+// ===== synthetic/events/created_013 =====
+// synthetic: true
+// header: NPC - 13 39
+// recovered-from-binary: false
+// body-hash: 077ee0a881d4
+
+NPC - 13 39
+if (created) {
+  this.n = 13;
+  this.tag = 2;
+  message syn-created-13;
+} else {
+  this.other = 13;
+}
+NPCEND
+
+// ===== synthetic/events/created_018 =====
+// synthetic: true
+// header: NPC - 18 54
+// recovered-from-binary: false
+// body-hash: ec268cf194ad
+
+NPC - 18 54
+if (created) {
+  this.n = 18;
+  this.tag = 2;
+  message syn-created-18;
+} else {
+  this.other = 18;
+}
+NPCEND
+
+// ===== synthetic/events/created_023 =====
+// synthetic: true
+// header: NPC - 23 5
+// recovered-from-binary: false
+// body-hash: 8eb3ad8fb9de
+
+NPC - 23 5
+if (created) {
+  this.n = 23;
+  this.tag = 2;
+  message syn-created-23;
+} else {
+  this.other = 23;
+}
+NPCEND
+
+// ===== synthetic/events/created_028 =====
+// synthetic: true
+// header: NPC - 28 20
+// recovered-from-binary: false
+// body-hash: b023c426d7f5
+
+NPC - 28 20
+if (created) {
+  this.n = 28;
+  this.tag = 2;
+  message syn-created-28;
+} else {
+  this.other = 28;
+}
+NPCEND
+
+// ===== synthetic/events/created_033 =====
+// synthetic: true
+// header: NPC - 33 35
+// recovered-from-binary: false
+// body-hash: 635a15a17698
+
+NPC - 33 35
+if (created) {
+  this.n = 33;
+  this.tag = 2;
+  message syn-created-33;
+} else {
+  this.other = 33;
+}
+NPCEND
+
+// ===== synthetic/events/created_038 =====
+// synthetic: true
+// header: NPC - 38 50
+// recovered-from-binary: false
+// body-hash: 47a6001fb433
+
+NPC - 38 50
+if (created) {
+  this.n = 38;
+  this.tag = 2;
+  message syn-created-38;
+} else {
+  this.other = 38;
+}
+NPCEND
+
+// ===== synthetic/events/timeout_003 =====
+// synthetic: true
+// header: NPC - 3 9
+// recovered-from-binary: false
+// body-hash: e905e4af2f88
+
+NPC - 3 9
+if (timeout) {
+  this.n = 3;
+  this.tag = 3;
+  message syn-timeout-3;
+} else {
+  this.other = 3;
+}
+NPCEND
+
+// ===== synthetic/events/timeout_008 =====
+// synthetic: true
+// header: NPC - 8 24
+// recovered-from-binary: false
+// body-hash: 8cff44f0c1ca
+
+NPC - 8 24
+if (timeout) {
+  this.n = 8;
+  this.tag = 3;
+  message syn-timeout-8;
+} else {
+  this.other = 8;
+}
+NPCEND
+
+// ===== synthetic/events/timeout_013 =====
+// synthetic: true
+// header: NPC - 13 39
+// recovered-from-binary: false
+// body-hash: 2f7238174259
+
+NPC - 13 39
+if (timeout) {
+  this.n = 13;
+  this.tag = 3;
+  message syn-timeout-13;
+} else {
+  this.other = 13;
+}
+NPCEND
+
+// ===== synthetic/events/timeout_018 =====
+// synthetic: true
+// header: NPC - 18 54
+// recovered-from-binary: false
+// body-hash: a975b2125c68
+
+NPC - 18 54
+if (timeout) {
+  this.n = 18;
+  this.tag = 3;
+  message syn-timeout-18;
+} else {
+  this.other = 18;
+}
+NPCEND
+
+// ===== synthetic/events/timeout_023 =====
+// synthetic: true
+// header: NPC - 23 5
+// recovered-from-binary: false
+// body-hash: 65beed8101c1
+
+NPC - 23 5
+if (timeout) {
+  this.n = 23;
+  this.tag = 3;
+  message syn-timeout-23;
+} else {
+  this.other = 23;
+}
+NPCEND
+
+// ===== synthetic/events/timeout_028 =====
+// synthetic: true
+// header: NPC - 28 20
+// recovered-from-binary: false
+// body-hash: 4ba87f537fd3
+
+NPC - 28 20
+if (timeout) {
+  this.n = 28;
+  this.tag = 3;
+  message syn-timeout-28;
+} else {
+  this.other = 28;
+}
+NPCEND
+
+// ===== synthetic/events/timeout_033 =====
+// synthetic: true
+// header: NPC - 33 35
+// recovered-from-binary: false
+// body-hash: 4c88df6828ef
+
+NPC - 33 35
+if (timeout) {
+  this.n = 33;
+  this.tag = 3;
+  message syn-timeout-33;
+} else {
+  this.other = 33;
+}
+NPCEND
+
+// ===== synthetic/events/timeout_038 =====
+// synthetic: true
+// header: NPC - 38 50
+// recovered-from-binary: false
+// body-hash: 9cce4980a5ef
+
+NPC - 38 50
+if (timeout) {
+  this.n = 38;
+  this.tag = 3;
+  message syn-timeout-38;
+} else {
+  this.other = 38;
+}
+NPCEND
+
+// ===== synthetic/events/playertouchsme_003 =====
+// synthetic: true
+// header: NPC - 3 9
+// recovered-from-binary: false
+// body-hash: 8a72eb25f17b
+
+NPC - 3 9
+if (playertouchsme) {
+  this.n = 3;
+  this.tag = 4;
+  message syn-playertouchsme-3;
+} else {
+  this.other = 3;
+}
+NPCEND
+
+// ===== synthetic/events/playertouchsme_008 =====
+// synthetic: true
+// header: NPC - 8 24
+// recovered-from-binary: false
+// body-hash: 600757d7d5d6
+
+NPC - 8 24
+if (playertouchsme) {
+  this.n = 8;
+  this.tag = 4;
+  message syn-playertouchsme-8;
+} else {
+  this.other = 8;
+}
+NPCEND
+
+// ===== synthetic/events/playertouchsme_013 =====
+// synthetic: true
+// header: NPC - 13 39
+// recovered-from-binary: false
+// body-hash: 1b78896e7716
+
+NPC - 13 39
+if (playertouchsme) {
+  this.n = 13;
+  this.tag = 4;
+  message syn-playertouchsme-13;
+} else {
+  this.other = 13;
+}
+NPCEND
+
+// ===== synthetic/events/playertouchsme_018 =====
+// synthetic: true
+// header: NPC - 18 54
+// recovered-from-binary: false
+// body-hash: f289cb309ca5
+
+NPC - 18 54
+if (playertouchsme) {
+  this.n = 18;
+  this.tag = 4;
+  message syn-playertouchsme-18;
+} else {
+  this.other = 18;
+}
+NPCEND
+
+// ===== synthetic/events/playertouchsme_023 =====
+// synthetic: true
+// header: NPC - 23 5
+// recovered-from-binary: false
+// body-hash: 84c60f4dcfa5
+
+NPC - 23 5
+if (playertouchsme) {
+  this.n = 23;
+  this.tag = 4;
+  message syn-playertouchsme-23;
+} else {
+  this.other = 23;
+}
+NPCEND
+
+// ===== synthetic/events/playertouchsme_028 =====
+// synthetic: true
+// header: NPC - 28 20
+// recovered-from-binary: false
+// body-hash: 684c32574bca
+
+NPC - 28 20
+if (playertouchsme) {
+  this.n = 28;
+  this.tag = 4;
+  message syn-playertouchsme-28;
+} else {
+  this.other = 28;
+}
+NPCEND
+
+// ===== synthetic/events/playertouchsme_033 =====
+// synthetic: true
+// header: NPC - 33 35
+// recovered-from-binary: false
+// body-hash: 87eba753fc4a
+
+NPC - 33 35
+if (playertouchsme) {
+  this.n = 33;
+  this.tag = 4;
+  message syn-playertouchsme-33;
+} else {
+  this.other = 33;
+}
+NPCEND
+
+// ===== synthetic/events/playertouchsme_038 =====
+// synthetic: true
+// header: NPC - 38 50
+// recovered-from-binary: false
+// body-hash: 93522a87e854
+
+NPC - 38 50
+if (playertouchsme) {
+  this.n = 38;
+  this.tag = 4;
+  message syn-playertouchsme-38;
+} else {
+  this.other = 38;
+}
+NPCEND
+
+// ===== synthetic/events/weaponfired_003 =====
+// synthetic: true
+// header: NPC - 3 9
+// recovered-from-binary: false
+// body-hash: 29b0d4d8a352
+
+NPC - 3 9
+if (weaponfired) {
+  this.n = 3;
+  this.tag = 5;
+  message syn-weaponfired-3;
+} else {
+  this.other = 3;
+}
+NPCEND
+
+// ===== synthetic/events/weaponfired_008 =====
+// synthetic: true
+// header: NPC - 8 24
+// recovered-from-binary: false
+// body-hash: 0a0166f20ae9
+
+NPC - 8 24
+if (weaponfired) {
+  this.n = 8;
+  this.tag = 5;
+  message syn-weaponfired-8;
+} else {
+  this.other = 8;
+}
+NPCEND
+
+// ===== synthetic/events/weaponfired_013 =====
+// synthetic: true
+// header: NPC - 13 39
+// recovered-from-binary: false
+// body-hash: 9bb9a9a3bf5f
+
+NPC - 13 39
+if (weaponfired) {
+  this.n = 13;
+  this.tag = 5;
+  message syn-weaponfired-13;
+} else {
+  this.other = 13;
+}
+NPCEND
+
+// ===== synthetic/events/weaponfired_018 =====
+// synthetic: true
+// header: NPC - 18 54
+// recovered-from-binary: false
+// body-hash: bd07e75131f2
+
+NPC - 18 54
+if (weaponfired) {
+  this.n = 18;
+  this.tag = 5;
+  message syn-weaponfired-18;
+} else {
+  this.other = 18;
+}
+NPCEND
+
+// ===== synthetic/events/weaponfired_023 =====
+// synthetic: true
+// header: NPC - 23 5
+// recovered-from-binary: false
+// body-hash: 447be9b5c69f
+
+NPC - 23 5
+if (weaponfired) {
+  this.n = 23;
+  this.tag = 5;
+  message syn-weaponfired-23;
+} else {
+  this.other = 23;
+}
+NPCEND
+
+// ===== synthetic/events/weaponfired_028 =====
+// synthetic: true
+// header: NPC - 28 20
+// recovered-from-binary: false
+// body-hash: d319f09e1d30
+
+NPC - 28 20
+if (weaponfired) {
+  this.n = 28;
+  this.tag = 5;
+  message syn-weaponfired-28;
+} else {
+  this.other = 28;
+}
+NPCEND
+
+// ===== synthetic/events/weaponfired_033 =====
+// synthetic: true
+// header: NPC - 33 35
+// recovered-from-binary: false
+// body-hash: 6ac98262ab7e
+
+NPC - 33 35
+if (weaponfired) {
+  this.n = 33;
+  this.tag = 5;
+  message syn-weaponfired-33;
+} else {
+  this.other = 33;
+}
+NPCEND
+
+// ===== synthetic/events/weaponfired_038 =====
+// synthetic: true
+// header: NPC - 38 50
+// recovered-from-binary: false
+// body-hash: c898552f9930
+
+NPC - 38 50
+if (weaponfired) {
+  this.n = 38;
+  this.tag = 5;
+  message syn-weaponfired-38;
+} else {
+  this.other = 38;
+}
+NPCEND
+
+// ===== synthetic/events/exploded_003 =====
+// synthetic: true
+// header: NPC - 3 9
+// recovered-from-binary: false
+// body-hash: be2627ad3072
+
+NPC - 3 9
+if (exploded) {
+  this.n = 3;
+  this.tag = 6;
+  message syn-exploded-3;
+} else {
+  this.other = 3;
+}
+NPCEND
+
+// ===== synthetic/events/exploded_008 =====
+// synthetic: true
+// header: NPC - 8 24
+// recovered-from-binary: false
+// body-hash: 615ba5520630
+
+NPC - 8 24
+if (exploded) {
+  this.n = 8;
+  this.tag = 6;
+  message syn-exploded-8;
+} else {
+  this.other = 8;
+}
+NPCEND
+
+// ===== synthetic/events/exploded_013 =====
+// synthetic: true
+// header: NPC - 13 39
+// recovered-from-binary: false
+// body-hash: 5a2c9a7c2e75
+
+NPC - 13 39
+if (exploded) {
+  this.n = 13;
+  this.tag = 6;
+  message syn-exploded-13;
+} else {
+  this.other = 13;
+}
+NPCEND
+
+// ===== synthetic/events/exploded_018 =====
+// synthetic: true
+// header: NPC - 18 54
+// recovered-from-binary: false
+// body-hash: d719f27a817d
+
+NPC - 18 54
+if (exploded) {
+  this.n = 18;
+  this.tag = 6;
+  message syn-exploded-18;
+} else {
+  this.other = 18;
+}
+NPCEND
+
+// ===== synthetic/events/exploded_023 =====
+// synthetic: true
+// header: NPC - 23 5
+// recovered-from-binary: false
+// body-hash: 9c66cedfc2a7
+
+NPC - 23 5
+if (exploded) {
+  this.n = 23;
+  this.tag = 6;
+  message syn-exploded-23;
+} else {
+  this.other = 23;
+}
+NPCEND
+
+// ===== synthetic/events/exploded_028 =====
+// synthetic: true
+// header: NPC - 28 20
+// recovered-from-binary: false
+// body-hash: 2945da3398ff
+
+NPC - 28 20
+if (exploded) {
+  this.n = 28;
+  this.tag = 6;
+  message syn-exploded-28;
+} else {
+  this.other = 28;
+}
+NPCEND
+
+// ===== synthetic/events/exploded_033 =====
+// synthetic: true
+// header: NPC - 33 35
+// recovered-from-binary: false
+// body-hash: 32623a5e972b
+
+NPC - 33 35
+if (exploded) {
+  this.n = 33;
+  this.tag = 6;
+  message syn-exploded-33;
+} else {
+  this.other = 33;
+}
+NPCEND
+
+// ===== synthetic/events/exploded_038 =====
+// synthetic: true
+// header: NPC - 38 50
+// recovered-from-binary: false
+// body-hash: 8ca1741ab3da
+
+NPC - 38 50
+if (exploded) {
+  this.n = 38;
+  this.tag = 6;
+  message syn-exploded-38;
+} else {
+  this.other = 38;
+}
+NPCEND
+
+// ===== synthetic/events/playersays_003 =====
+// synthetic: true
+// header: NPC - 3 9
+// recovered-from-binary: false
+// body-hash: 9da38b596f1c
+
+NPC - 3 9
+if (playersays) {
+  this.n = 3;
+  this.tag = 7;
+  message syn-playersays-3;
+} else {
+  this.other = 3;
+}
+NPCEND
+
+// ===== synthetic/events/playersays_008 =====
+// synthetic: true
+// header: NPC - 8 24
+// recovered-from-binary: false
+// body-hash: de8b26ac19f6
+
+NPC - 8 24
+if (playersays) {
+  this.n = 8;
+  this.tag = 7;
+  message syn-playersays-8;
+} else {
+  this.other = 8;
+}
+NPCEND
+
+// ===== synthetic/events/playersays_013 =====
+// synthetic: true
+// header: NPC - 13 39
+// recovered-from-binary: false
+// body-hash: 0184ded1ea6a
+
+NPC - 13 39
+if (playersays) {
+  this.n = 13;
+  this.tag = 7;
+  message syn-playersays-13;
+} else {
+  this.other = 13;
+}
+NPCEND
+
+// ===== synthetic/events/playersays_018 =====
+// synthetic: true
+// header: NPC - 18 54
+// recovered-from-binary: false
+// body-hash: b5966a32c994
+
+NPC - 18 54
+if (playersays) {
+  this.n = 18;
+  this.tag = 7;
+  message syn-playersays-18;
+} else {
+  this.other = 18;
+}
+NPCEND
+
+// ===== synthetic/events/playersays_023 =====
+// synthetic: true
+// header: NPC - 23 5
+// recovered-from-binary: false
+// body-hash: 4270ae17e33f
+
+NPC - 23 5
+if (playersays) {
+  this.n = 23;
+  this.tag = 7;
+  message syn-playersays-23;
+} else {
+  this.other = 23;
+}
+NPCEND
+
+// ===== synthetic/events/playersays_028 =====
+// synthetic: true
+// header: NPC - 28 20
+// recovered-from-binary: false
+// body-hash: eed30506369a
+
+NPC - 28 20
+if (playersays) {
+  this.n = 28;
+  this.tag = 7;
+  message syn-playersays-28;
+} else {
+  this.other = 28;
+}
+NPCEND
+
+// ===== synthetic/events/playersays_033 =====
+// synthetic: true
+// header: NPC - 33 35
+// recovered-from-binary: false
+// body-hash: c2e4ef98bc6e
+
+NPC - 33 35
+if (playersays) {
+  this.n = 33;
+  this.tag = 7;
+  message syn-playersays-33;
+} else {
+  this.other = 33;
+}
+NPCEND
+
+// ===== synthetic/events/playersays_038 =====
+// synthetic: true
+// header: NPC - 38 50
+// recovered-from-binary: false
+// body-hash: aa900c947ca9
+
+NPC - 38 50
+if (playersays) {
+  this.n = 38;
+  this.tag = 7;
+  message syn-playersays-38;
+} else {
+  this.other = 38;
+}
+NPCEND
+
+// ===== synthetic/loops/scan_003 =====
+// synthetic: true
+// header: NPC - 3 6
+// recovered-from-binary: false
+// body-hash: 1dc0bc407390
+
+NPC - 3 6
+if (created) {
+  init3();
+}
+function init3() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*3+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn3;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_008 =====
+// synthetic: true
+// header: NPC - 8 16
+// recovered-from-binary: false
+// body-hash: 3c2028cdcbb4
+
+NPC - 8 16
+if (created) {
+  init8();
+}
+function init8() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*8+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn8;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_013 =====
+// synthetic: true
+// header: NPC - 13 26
+// recovered-from-binary: false
+// body-hash: 47b25ed8655a
+
+NPC - 13 26
+if (created) {
+  init13();
+}
+function init13() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*13+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn13;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_018 =====
+// synthetic: true
+// header: NPC - 18 36
+// recovered-from-binary: false
+// body-hash: 8b4e816d4445
+
+NPC - 18 36
+if (created) {
+  init18();
+}
+function init18() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*18+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn18;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_023 =====
+// synthetic: true
+// header: NPC - 23 46
+// recovered-from-binary: false
+// body-hash: ce41a6fa2437
+
+NPC - 23 46
+if (created) {
+  init23();
+}
+function init23() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*23+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn23;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_028 =====
+// synthetic: true
+// header: NPC - 28 56
+// recovered-from-binary: false
+// body-hash: 31bcb35a230f
+
+NPC - 28 56
+if (created) {
+  init28();
+}
+function init28() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*28+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn28;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_033 =====
+// synthetic: true
+// header: NPC - 33 6
+// recovered-from-binary: false
+// body-hash: 697825b973f7
+
+NPC - 33 6
+if (created) {
+  init33();
+}
+function init33() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*33+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn33;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_038 =====
+// synthetic: true
+// header: NPC - 38 16
+// recovered-from-binary: false
+// body-hash: 69c45a85d842
+
+NPC - 38 16
+if (created) {
+  init38();
+}
+function init38() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*38+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn38;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_043 =====
+// synthetic: true
+// header: NPC - 43 26
+// recovered-from-binary: false
+// body-hash: c0c39ff0a9bf
+
+NPC - 43 26
+if (created) {
+  init43();
+}
+function init43() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*43+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn43;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_048 =====
+// synthetic: true
+// header: NPC - 48 36
+// recovered-from-binary: false
+// body-hash: 8bf943a5c5bc
+
+NPC - 48 36
+if (created) {
+  init48();
+}
+function init48() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*48+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn48;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_053 =====
+// synthetic: true
+// header: NPC - 53 46
+// recovered-from-binary: false
+// body-hash: c5b40a1de5a7
+
+NPC - 53 46
+if (created) {
+  init53();
+}
+function init53() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*53+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn53;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_058 =====
+// synthetic: true
+// header: NPC - 58 56
+// recovered-from-binary: false
+// body-hash: a20f1bfb2b24
+
+NPC - 58 56
+if (created) {
+  init58();
+}
+function init58() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*58+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn58;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_063 =====
+// synthetic: true
+// header: NPC - 3 6
+// recovered-from-binary: false
+// body-hash: 9065b41a5b99
+
+NPC - 3 6
+if (created) {
+  init63();
+}
+function init63() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*63+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn63;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_068 =====
+// synthetic: true
+// header: NPC - 8 16
+// recovered-from-binary: false
+// body-hash: 43e61d9e0d0a
+
+NPC - 8 16
+if (created) {
+  init68();
+}
+function init68() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*68+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn68;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_073 =====
+// synthetic: true
+// header: NPC - 13 26
+// recovered-from-binary: false
+// body-hash: 6d53cbdca4f4
+
+NPC - 13 26
+if (created) {
+  init73();
+}
+function init73() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*73+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn73;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_078 =====
+// synthetic: true
+// header: NPC - 18 36
+// recovered-from-binary: false
+// body-hash: 90b43dc66d14
+
+NPC - 18 36
+if (created) {
+  init78();
+}
+function init78() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*78+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn78;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_083 =====
+// synthetic: true
+// header: NPC - 23 46
+// recovered-from-binary: false
+// body-hash: 08a32620fb14
+
+NPC - 23 46
+if (created) {
+  init83();
+}
+function init83() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*83+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn83;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_088 =====
+// synthetic: true
+// header: NPC - 28 56
+// recovered-from-binary: false
+// body-hash: 78b2e5e52f99
+
+NPC - 28 56
+if (created) {
+  init88();
+}
+function init88() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*88+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn88;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_093 =====
+// synthetic: true
+// header: NPC - 33 6
+// recovered-from-binary: false
+// body-hash: 8da81001e47b
+
+NPC - 33 6
+if (created) {
+  init93();
+}
+function init93() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*93+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn93;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_098 =====
+// synthetic: true
+// header: NPC - 38 16
+// recovered-from-binary: false
+// body-hash: 031723e9794f
+
+NPC - 38 16
+if (created) {
+  init98();
+}
+function init98() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*98+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn98;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_103 =====
+// synthetic: true
+// header: NPC - 43 26
+// recovered-from-binary: false
+// body-hash: a615d4f1647f
+
+NPC - 43 26
+if (created) {
+  init103();
+}
+function init103() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*103+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn103;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_108 =====
+// synthetic: true
+// header: NPC - 48 36
+// recovered-from-binary: false
+// body-hash: 457b6c5d2f2f
+
+NPC - 48 36
+if (created) {
+  init108();
+}
+function init108() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*108+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn108;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_113 =====
+// synthetic: true
+// header: NPC - 53 46
+// recovered-from-binary: false
+// body-hash: fbcfbb6f971a
+
+NPC - 53 46
+if (created) {
+  init113();
+}
+function init113() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*113+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn113;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/loops/scan_118 =====
+// synthetic: true
+// header: NPC - 58 56
+// recovered-from-binary: false
+// body-hash: a135cad26ad3
+
+NPC - 58 56
+if (created) {
+  init118();
+}
+function init118() {
+  setarray this.a,4;
+  for (this.i=0;this.i<4;this.i++) {
+    this.a[this.i] = this.i*118+1;
+  }
+  this.sum = 0;
+  this.i = 0;
+  while (this.i < 4) {
+    this.sum += this.a[this.i];
+    this.i++;
+  }
+  setstring this.label,syn118;
+  message #s(this.label) #v(this.sum);
+}
+NPCEND
+
+// ===== synthetic/images/show_003 =====
+// synthetic: true
+// header: NPC marker.png 3 15
+// recovered-from-binary: false
+// body-hash: 0f74a268e565
+
+NPC marker.png 3 15
+if (playerenters) {
+  showimg 103,syn3.png,3,3;
+  changeimgpart 103,3,0,16,32;
+  changeimgvis 103,1;
+  changeimgcolors 103,1,0.5,0.25,1;
+  changeimgzoom 103,1.0;
+}
+if (timeout) {
+  hideimg 103;
+}
+NPCEND
+
+// ===== synthetic/images/show_008 =====
+// synthetic: true
+// header: NPC marker.png 8 40
+// recovered-from-binary: false
+// body-hash: 97e30d43b66b
+
+NPC marker.png 8 40
+if (playerenters) {
+  showimg 108,syn8.png,8,8;
+  changeimgpart 108,8,0,16,32;
+  changeimgvis 108,1;
+  changeimgcolors 108,1,0.5,0.25,1;
+  changeimgzoom 108,1.0;
+}
+if (timeout) {
+  hideimg 108;
+}
+NPCEND
+
+// ===== synthetic/images/show_013 =====
+// synthetic: true
+// header: NPC marker.png 13 15
+// recovered-from-binary: false
+// body-hash: e446635197e1
+
+NPC marker.png 13 15
+if (playerenters) {
+  showimg 113,syn13.png,13,13;
+  changeimgpart 113,13,0,16,32;
+  changeimgvis 113,1;
+  changeimgcolors 113,1,0.5,0.25,1;
+  changeimgzoom 113,1.0;
+}
+if (timeout) {
+  hideimg 113;
+}
+NPCEND
+
+// ===== synthetic/images/show_018 =====
+// synthetic: true
+// header: NPC marker.png 18 40
+// recovered-from-binary: false
+// body-hash: 64b68d8c731a
+
+NPC marker.png 18 40
+if (playerenters) {
+  showimg 118,syn18.png,18,18;
+  changeimgpart 118,2,0,16,32;
+  changeimgvis 118,1;
+  changeimgcolors 118,1,0.5,0.25,1;
+  changeimgzoom 118,1.0;
+}
+if (timeout) {
+  hideimg 118;
+}
+NPCEND
+
+// ===== synthetic/images/show_023 =====
+// synthetic: true
+// header: NPC marker.png 23 15
+// recovered-from-binary: false
+// body-hash: a072705115c6
+
+NPC marker.png 23 15
+if (playerenters) {
+  showimg 123,syn23.png,23,23;
+  changeimgpart 123,7,0,16,32;
+  changeimgvis 123,1;
+  changeimgcolors 123,1,0.5,0.25,1;
+  changeimgzoom 123,1.0;
+}
+if (timeout) {
+  hideimg 123;
+}
+NPCEND
+
+// ===== synthetic/images/show_028 =====
+// synthetic: true
+// header: NPC marker.png 28 40
+// recovered-from-binary: false
+// body-hash: 1360ebab3bfa
+
+NPC marker.png 28 40
+if (playerenters) {
+  showimg 128,syn28.png,28,28;
+  changeimgpart 128,12,0,16,32;
+  changeimgvis 128,1;
+  changeimgcolors 128,1,0.5,0.25,1;
+  changeimgzoom 128,1.0;
+}
+if (timeout) {
+  hideimg 128;
+}
+NPCEND
+
+// ===== synthetic/images/show_033 =====
+// synthetic: true
+// header: NPC marker.png 33 15
+// recovered-from-binary: false
+// body-hash: 07fa9b8b370e
+
+NPC marker.png 33 15
+if (playerenters) {
+  showimg 133,syn33.png,33,3;
+  changeimgpart 133,1,0,16,32;
+  changeimgvis 133,1;
+  changeimgcolors 133,1,0.5,0.25,1;
+  changeimgzoom 133,1.0;
+}
+if (timeout) {
+  hideimg 133;
+}
+NPCEND
+
+// ===== synthetic/images/show_038 =====
+// synthetic: true
+// header: NPC marker.png 38 40
+// recovered-from-binary: false
+// body-hash: 3eb8733304de
+
+NPC marker.png 38 40
+if (playerenters) {
+  showimg 138,syn38.png,38,8;
+  changeimgpart 138,6,0,16,32;
+  changeimgvis 138,1;
+  changeimgcolors 138,1,0.5,0.25,1;
+  changeimgzoom 138,1.0;
+}
+if (timeout) {
+  hideimg 138;
+}
+NPCEND
+
+// ===== synthetic/images/show_043 =====
+// synthetic: true
+// header: NPC marker.png 43 15
+// recovered-from-binary: false
+// body-hash: 5e62c986cd01
+
+NPC marker.png 43 15
+if (playerenters) {
+  showimg 143,syn43.png,3,13;
+  changeimgpart 143,11,0,16,32;
+  changeimgvis 143,1;
+  changeimgcolors 143,1,0.5,0.25,1;
+  changeimgzoom 143,1.0;
+}
+if (timeout) {
+  hideimg 143;
+}
+NPCEND
+
+// ===== synthetic/images/show_048 =====
+// synthetic: true
+// header: NPC marker.png 48 40
+// recovered-from-binary: false
+// body-hash: 91078390ea27
+
+NPC marker.png 48 40
+if (playerenters) {
+  showimg 148,syn48.png,8,18;
+  changeimgpart 148,0,0,16,32;
+  changeimgvis 148,1;
+  changeimgcolors 148,1,0.5,0.25,1;
+  changeimgzoom 148,1.0;
+}
+if (timeout) {
+  hideimg 148;
+}
+NPCEND
+
+// ===== synthetic/images/show_053 =====
+// synthetic: true
+// header: NPC marker.png 3 15
+// recovered-from-binary: false
+// body-hash: d4dcd971c891
+
+NPC marker.png 3 15
+if (playerenters) {
+  showimg 153,syn53.png,13,23;
+  changeimgpart 153,5,0,16,32;
+  changeimgvis 153,1;
+  changeimgcolors 153,1,0.5,0.25,1;
+  changeimgzoom 153,1.0;
+}
+if (timeout) {
+  hideimg 153;
+}
+NPCEND
+
+// ===== synthetic/images/show_058 =====
+// synthetic: true
+// header: NPC marker.png 8 40
+// recovered-from-binary: false
+// body-hash: 919ce5e77163
+
+NPC marker.png 8 40
+if (playerenters) {
+  showimg 158,syn58.png,18,28;
+  changeimgpart 158,10,0,16,32;
+  changeimgvis 158,1;
+  changeimgcolors 158,1,0.5,0.25,1;
+  changeimgzoom 158,1.0;
+}
+if (timeout) {
+  hideimg 158;
+}
+NPCEND
+
+// ===== synthetic/images/show_063 =====
+// synthetic: true
+// header: NPC marker.png 13 15
+// recovered-from-binary: false
+// body-hash: 86ab18c091d1
+
+NPC marker.png 13 15
+if (playerenters) {
+  showimg 163,syn63.png,23,3;
+  changeimgpart 163,15,0,16,32;
+  changeimgvis 163,1;
+  changeimgcolors 163,1,0.5,0.25,1;
+  changeimgzoom 163,1.0;
+}
+if (timeout) {
+  hideimg 163;
+}
+NPCEND
+
+// ===== synthetic/images/show_068 =====
+// synthetic: true
+// header: NPC marker.png 18 40
+// recovered-from-binary: false
+// body-hash: c3b80069e091
+
+NPC marker.png 18 40
+if (playerenters) {
+  showimg 168,syn68.png,28,8;
+  changeimgpart 168,4,0,16,32;
+  changeimgvis 168,1;
+  changeimgcolors 168,1,0.5,0.25,1;
+  changeimgzoom 168,1.0;
+}
+if (timeout) {
+  hideimg 168;
+}
+NPCEND
+
+// ===== synthetic/images/show_073 =====
+// synthetic: true
+// header: NPC marker.png 23 15
+// recovered-from-binary: false
+// body-hash: 7d37ea0d93f2
+
+NPC marker.png 23 15
+if (playerenters) {
+  showimg 173,syn73.png,33,13;
+  changeimgpart 173,9,0,16,32;
+  changeimgvis 173,1;
+  changeimgcolors 173,1,0.5,0.25,1;
+  changeimgzoom 173,1.0;
+}
+if (timeout) {
+  hideimg 173;
+}
+NPCEND
+
+// ===== synthetic/images/show_078 =====
+// synthetic: true
+// header: NPC marker.png 28 40
+// recovered-from-binary: false
+// body-hash: c8d87d3831a0
+
+NPC marker.png 28 40
+if (playerenters) {
+  showimg 178,syn78.png,38,18;
+  changeimgpart 178,14,0,16,32;
+  changeimgvis 178,1;
+  changeimgcolors 178,1,0.5,0.25,1;
+  changeimgzoom 178,1.0;
+}
+if (timeout) {
+  hideimg 178;
+}
+NPCEND
+
+// ===== synthetic/images/show_083 =====
+// synthetic: true
+// header: NPC marker.png 33 15
+// recovered-from-binary: false
+// body-hash: 49f1267b309c
+
+NPC marker.png 33 15
+if (playerenters) {
+  showimg 183,syn83.png,3,23;
+  changeimgpart 183,3,0,16,32;
+  changeimgvis 183,1;
+  changeimgcolors 183,1,0.5,0.25,1;
+  changeimgzoom 183,1.0;
+}
+if (timeout) {
+  hideimg 183;
+}
+NPCEND
+
+// ===== synthetic/images/show_088 =====
+// synthetic: true
+// header: NPC marker.png 38 40
+// recovered-from-binary: false
+// body-hash: b08333bbab45
+
+NPC marker.png 38 40
+if (playerenters) {
+  showimg 188,syn88.png,8,28;
+  changeimgpart 188,8,0,16,32;
+  changeimgvis 188,1;
+  changeimgcolors 188,1,0.5,0.25,1;
+  changeimgzoom 188,1.0;
+}
+if (timeout) {
+  hideimg 188;
+}
+NPCEND
+
+// ===== synthetic/images/show_093 =====
+// synthetic: true
+// header: NPC marker.png 43 15
+// recovered-from-binary: false
+// body-hash: 70274ecf1897
+
+NPC marker.png 43 15
+if (playerenters) {
+  showimg 193,syn93.png,13,3;
+  changeimgpart 193,13,0,16,32;
+  changeimgvis 193,1;
+  changeimgcolors 193,1,0.5,0.25,1;
+  changeimgzoom 193,1.0;
+}
+if (timeout) {
+  hideimg 193;
+}
+NPCEND
+
+// ===== synthetic/images/show_098 =====
+// synthetic: true
+// header: NPC marker.png 48 40
+// recovered-from-binary: false
+// body-hash: 0d83dd8c344c
+
+NPC marker.png 48 40
+if (playerenters) {
+  showimg 198,syn98.png,18,8;
+  changeimgpart 198,2,0,16,32;
+  changeimgvis 198,1;
+  changeimgcolors 198,1,0.5,0.25,1;
+  changeimgzoom 198,1.0;
+}
+if (timeout) {
+  hideimg 198;
+}
+NPCEND
+
+// ===== synthetic/strings/path_003 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 9a38572e937c
+
+NPC - 0 0
+if (created) {
+  setstring this.path,3,4,5,6;
+  this.x = strtofloat(#I(this.path,0));
+  this.y = strtofloat(#I(this.path,1));
+  this.len = sarraylen(this.path);
+  tokenize this.path,#s(this.path),,;
+  replacestring this.path,syn,ok;
+  addstring flag3,entry3;
+}
+NPCEND
+
+// ===== synthetic/strings/path_008 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 4f25dab2c12a
+
+NPC - 0 0
+if (created) {
+  setstring this.path,8,9,10,11;
+  this.x = strtofloat(#I(this.path,0));
+  this.y = strtofloat(#I(this.path,1));
+  this.len = sarraylen(this.path);
+  tokenize this.path,#s(this.path),,;
+  replacestring this.path,syn,ok;
+  addstring flag8,entry8;
+}
+NPCEND
+
+// ===== synthetic/strings/path_013 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: c0026ce4e92e
+
+NPC - 0 0
+if (created) {
+  setstring this.path,13,14,15,16;
+  this.x = strtofloat(#I(this.path,0));
+  this.y = strtofloat(#I(this.path,1));
+  this.len = sarraylen(this.path);
+  tokenize this.path,#s(this.path),,;
+  replacestring this.path,syn,ok;
+  addstring flag13,entry13;
+}
+NPCEND
+
+// ===== synthetic/strings/path_018 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 9e19010cf572
+
+NPC - 0 0
+if (created) {
+  setstring this.path,18,19,20,21;
+  this.x = strtofloat(#I(this.path,0));
+  this.y = strtofloat(#I(this.path,1));
+  this.len = sarraylen(this.path);
+  tokenize this.path,#s(this.path),,;
+  replacestring this.path,syn,ok;
+  addstring flag18,entry18;
+}
+NPCEND
+
+// ===== synthetic/strings/path_023 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 3263f3d72b66
+
+NPC - 0 0
+if (created) {
+  setstring this.path,23,24,25,26;
+  this.x = strtofloat(#I(this.path,0));
+  this.y = strtofloat(#I(this.path,1));
+  this.len = sarraylen(this.path);
+  tokenize this.path,#s(this.path),,;
+  replacestring this.path,syn,ok;
+  addstring flag23,entry23;
+}
+NPCEND
+
+// ===== synthetic/strings/path_028 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: be8253c1bce2
+
+NPC - 0 0
+if (created) {
+  setstring this.path,28,29,30,31;
+  this.x = strtofloat(#I(this.path,0));
+  this.y = strtofloat(#I(this.path,1));
+  this.len = sarraylen(this.path);
+  tokenize this.path,#s(this.path),,;
+  replacestring this.path,syn,ok;
+  addstring flag28,entry28;
+}
+NPCEND
+
+// ===== synthetic/strings/path_033 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 3c773af7d0ac
+
+NPC - 0 0
+if (created) {
+  setstring this.path,33,34,35,36;
+  this.x = strtofloat(#I(this.path,0));
+  this.y = strtofloat(#I(this.path,1));
+  this.len = sarraylen(this.path);
+  tokenize this.path,#s(this.path),,;
+  replacestring this.path,syn,ok;
+  addstring flag33,entry33;
+}
+NPCEND
+
+// ===== synthetic/strings/path_038 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 220c548b37b5
+
+NPC - 0 0
+if (created) {
+  setstring this.path,38,39,40,41;
+  this.x = strtofloat(#I(this.path,0));
+  this.y = strtofloat(#I(this.path,1));
+  this.len = sarraylen(this.path);
+  tokenize this.path,#s(this.path),,;
+  replacestring this.path,syn,ok;
+  addstring flag38,entry38;
+}
+NPCEND
+
+// ===== synthetic/strings/path_043 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: b0a66e4beba1
+
+NPC - 0 0
+if (created) {
+  setstring this.path,43,44,45,46;
+  this.x = strtofloat(#I(this.path,0));
+  this.y = strtofloat(#I(this.path,1));
+  this.len = sarraylen(this.path);
+  tokenize this.path,#s(this.path),,;
+  replacestring this.path,syn,ok;
+  addstring flag43,entry43;
+}
+NPCEND
+
+// ===== synthetic/strings/path_048 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: fd872256bbac
+
+NPC - 0 0
+if (created) {
+  setstring this.path,48,49,50,51;
+  this.x = strtofloat(#I(this.path,0));
+  this.y = strtofloat(#I(this.path,1));
+  this.len = sarraylen(this.path);
+  tokenize this.path,#s(this.path),,;
+  replacestring this.path,syn,ok;
+  addstring flag48,entry48;
+}
+NPCEND
+
+// ===== synthetic/strings/path_053 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: afef5f867191
+
+NPC - 0 0
+if (created) {
+  setstring this.path,53,54,55,56;
+  this.x = strtofloat(#I(this.path,0));
+  this.y = strtofloat(#I(this.path,1));
+  this.len = sarraylen(this.path);
+  tokenize this.path,#s(this.path),,;
+  replacestring this.path,syn,ok;
+  addstring flag53,entry53;
+}
+NPCEND
+
+// ===== synthetic/strings/path_058 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: f2f2566c2999
+
+NPC - 0 0
+if (created) {
+  setstring this.path,58,59,60,61;
+  this.x = strtofloat(#I(this.path,0));
+  this.y = strtofloat(#I(this.path,1));
+  this.len = sarraylen(this.path);
+  tokenize this.path,#s(this.path),,;
+  replacestring this.path,syn,ok;
+  addstring flag58,entry58;
+}
+NPCEND
+
+// ===== synthetic/strings/path_063 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: ab690d728a53
+
+NPC - 0 0
+if (created) {
+  setstring this.path,63,0,1,2;
+  this.x = strtofloat(#I(this.path,0));
+  this.y = strtofloat(#I(this.path,1));
+  this.len = sarraylen(this.path);
+  tokenize this.path,#s(this.path),,;
+  replacestring this.path,syn,ok;
+  addstring flag63,entry63;
+}
+NPCEND
+
+// ===== synthetic/strings/path_068 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 5dc1fb1861f4
+
+NPC - 0 0
+if (created) {
+  setstring this.path,68,5,6,7;
+  this.x = strtofloat(#I(this.path,0));
+  this.y = strtofloat(#I(this.path,1));
+  this.len = sarraylen(this.path);
+  tokenize this.path,#s(this.path),,;
+  replacestring this.path,syn,ok;
+  addstring flag68,entry68;
+}
+NPCEND
+
+// ===== synthetic/strings/path_073 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 503d8627b0e2
+
+NPC - 0 0
+if (created) {
+  setstring this.path,73,10,11,12;
+  this.x = strtofloat(#I(this.path,0));
+  this.y = strtofloat(#I(this.path,1));
+  this.len = sarraylen(this.path);
+  tokenize this.path,#s(this.path),,;
+  replacestring this.path,syn,ok;
+  addstring flag73,entry73;
+}
+NPCEND
+
+// ===== synthetic/strings/path_078 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 6d0a90a63550
+
+NPC - 0 0
+if (created) {
+  setstring this.path,78,15,16,17;
+  this.x = strtofloat(#I(this.path,0));
+  this.y = strtofloat(#I(this.path,1));
+  this.len = sarraylen(this.path);
+  tokenize this.path,#s(this.path),,;
+  replacestring this.path,syn,ok;
+  addstring flag78,entry78;
+}
+NPCEND
+
+// ===== synthetic/chars/npc_003 =====
+// synthetic: true
+// header: NPC body.png 6 9
+// recovered-from-binary: false
+// body-hash: 8fd5c12a7a51
+
+NPC body.png 6 9
+if (created) {
+  showcharacter;
+  setcharprop #3,head3.png;
+  setcharprop #C0,orange;
+  setcharprop #C1,white;
+  setcharprop #2,shield0.gif;
+  shieldpower = 3;
+  dir = 3;
+  setcharani idle,;
+  setani walk3;
+  dontblock;
+  drawoverplayer;
+}
+if (timeout) {
+  this.dx = playerx - x;
+  this.dy = playery - y;
+  if (this.dx > 0) x += 0.2;
+  if (this.dx < 0) x -= 0.2;
+  setcoloreffect 0.1,0.2,0.3,0.4;
+}
+NPCEND
+
+// ===== synthetic/chars/npc_008 =====
+// synthetic: true
+// header: NPC body.png 16 24
+// recovered-from-binary: false
+// body-hash: b00f1bbc0897
+
+NPC body.png 16 24
+if (created) {
+  showcharacter;
+  setcharprop #3,head0.png;
+  setcharprop #C0,orange;
+  setcharprop #C1,white;
+  setcharprop #2,shield2.gif;
+  shieldpower = 3;
+  dir = 0;
+  setcharani idle,;
+  setani walk0;
+  dontblock;
+  drawoverplayer;
+}
+if (timeout) {
+  this.dx = playerx - x;
+  this.dy = playery - y;
+  if (this.dx > 0) x += 0.2;
+  if (this.dx < 0) x -= 0.2;
+  setcoloreffect 0.1,0.2,0.3,0.4;
+}
+NPCEND
+
+// ===== synthetic/chars/npc_013 =====
+// synthetic: true
+// header: NPC body.png 26 39
+// recovered-from-binary: false
+// body-hash: e898f165145a
+
+NPC body.png 26 39
+if (created) {
+  showcharacter;
+  setcharprop #3,head5.png;
+  setcharprop #C0,orange;
+  setcharprop #C1,white;
+  setcharprop #2,shield1.gif;
+  shieldpower = 3;
+  dir = 1;
+  setcharani idle,;
+  setani walk1;
+  dontblock;
+  drawoverplayer;
+}
+if (timeout) {
+  this.dx = playerx - x;
+  this.dy = playery - y;
+  if (this.dx > 0) x += 0.2;
+  if (this.dx < 0) x -= 0.2;
+  setcoloreffect 0.1,0.2,0.3,0.4;
+}
+NPCEND
+
+// ===== synthetic/chars/npc_018 =====
+// synthetic: true
+// header: NPC body.png 36 54
+// recovered-from-binary: false
+// body-hash: 161980c1427b
+
+NPC body.png 36 54
+if (created) {
+  showcharacter;
+  setcharprop #3,head2.png;
+  setcharprop #C0,orange;
+  setcharprop #C1,white;
+  setcharprop #2,shield0.gif;
+  shieldpower = 3;
+  dir = 2;
+  setcharani idle,;
+  setani walk2;
+  dontblock;
+  drawoverplayer;
+}
+if (timeout) {
+  this.dx = playerx - x;
+  this.dy = playery - y;
+  if (this.dx > 0) x += 0.2;
+  if (this.dx < 0) x -= 0.2;
+  setcoloreffect 0.1,0.2,0.3,0.4;
+}
+NPCEND
+
+// ===== synthetic/chars/npc_023 =====
+// synthetic: true
+// header: NPC body.png 46 9
+// recovered-from-binary: false
+// body-hash: e6046b234ff7
+
+NPC body.png 46 9
+if (created) {
+  showcharacter;
+  setcharprop #3,head7.png;
+  setcharprop #C0,orange;
+  setcharprop #C1,white;
+  setcharprop #2,shield2.gif;
+  shieldpower = 3;
+  dir = 3;
+  setcharani idle,;
+  setani walk3;
+  dontblock;
+  drawoverplayer;
+}
+if (timeout) {
+  this.dx = playerx - x;
+  this.dy = playery - y;
+  if (this.dx > 0) x += 0.2;
+  if (this.dx < 0) x -= 0.2;
+  setcoloreffect 0.1,0.2,0.3,0.4;
+}
+NPCEND
+
+// ===== synthetic/chars/npc_028 =====
+// synthetic: true
+// header: NPC body.png 56 24
+// recovered-from-binary: false
+// body-hash: 716d884ec490
+
+NPC body.png 56 24
+if (created) {
+  showcharacter;
+  setcharprop #3,head4.png;
+  setcharprop #C0,orange;
+  setcharprop #C1,white;
+  setcharprop #2,shield1.gif;
+  shieldpower = 3;
+  dir = 0;
+  setcharani idle,;
+  setani walk0;
+  dontblock;
+  drawoverplayer;
+}
+if (timeout) {
+  this.dx = playerx - x;
+  this.dy = playery - y;
+  if (this.dx > 0) x += 0.2;
+  if (this.dx < 0) x -= 0.2;
+  setcoloreffect 0.1,0.2,0.3,0.4;
+}
+NPCEND
+
+// ===== synthetic/chars/npc_033 =====
+// synthetic: true
+// header: NPC body.png 6 39
+// recovered-from-binary: false
+// body-hash: 9af3bcd28b0f
+
+NPC body.png 6 39
+if (created) {
+  showcharacter;
+  setcharprop #3,head1.png;
+  setcharprop #C0,orange;
+  setcharprop #C1,white;
+  setcharprop #2,shield0.gif;
+  shieldpower = 3;
+  dir = 1;
+  setcharani idle,;
+  setani walk1;
+  dontblock;
+  drawoverplayer;
+}
+if (timeout) {
+  this.dx = playerx - x;
+  this.dy = playery - y;
+  if (this.dx > 0) x += 0.2;
+  if (this.dx < 0) x -= 0.2;
+  setcoloreffect 0.1,0.2,0.3,0.4;
+}
+NPCEND
+
+// ===== synthetic/chars/npc_038 =====
+// synthetic: true
+// header: NPC body.png 16 54
+// recovered-from-binary: false
+// body-hash: d05740d44612
+
+NPC body.png 16 54
+if (created) {
+  showcharacter;
+  setcharprop #3,head6.png;
+  setcharprop #C0,orange;
+  setcharprop #C1,white;
+  setcharprop #2,shield2.gif;
+  shieldpower = 3;
+  dir = 2;
+  setcharani idle,;
+  setani walk2;
+  dontblock;
+  drawoverplayer;
+}
+if (timeout) {
+  this.dx = playerx - x;
+  this.dy = playery - y;
+  if (this.dx > 0) x += 0.2;
+  if (this.dx < 0) x -= 0.2;
+  setcoloreffect 0.1,0.2,0.3,0.4;
+}
+NPCEND
+
+// ===== synthetic/chars/npc_043 =====
+// synthetic: true
+// header: NPC body.png 26 9
+// recovered-from-binary: false
+// body-hash: bbc0049335fa
+
+NPC body.png 26 9
+if (created) {
+  showcharacter;
+  setcharprop #3,head3.png;
+  setcharprop #C0,orange;
+  setcharprop #C1,white;
+  setcharprop #2,shield1.gif;
+  shieldpower = 3;
+  dir = 3;
+  setcharani idle,;
+  setani walk3;
+  dontblock;
+  drawoverplayer;
+}
+if (timeout) {
+  this.dx = playerx - x;
+  this.dy = playery - y;
+  if (this.dx > 0) x += 0.2;
+  if (this.dx < 0) x -= 0.2;
+  setcoloreffect 0.1,0.2,0.3,0.4;
+}
+NPCEND
+
+// ===== synthetic/chars/npc_048 =====
+// synthetic: true
+// header: NPC body.png 36 24
+// recovered-from-binary: false
+// body-hash: d0748ef529a2
+
+NPC body.png 36 24
+if (created) {
+  showcharacter;
+  setcharprop #3,head0.png;
+  setcharprop #C0,orange;
+  setcharprop #C1,white;
+  setcharprop #2,shield0.gif;
+  shieldpower = 3;
+  dir = 0;
+  setcharani idle,;
+  setani walk0;
+  dontblock;
+  drawoverplayer;
+}
+if (timeout) {
+  this.dx = playerx - x;
+  this.dy = playery - y;
+  if (this.dx > 0) x += 0.2;
+  if (this.dx < 0) x -= 0.2;
+  setcoloreffect 0.1,0.2,0.3,0.4;
+}
+NPCEND
+
+// ===== synthetic/chars/npc_053 =====
+// synthetic: true
+// header: NPC body.png 46 39
+// recovered-from-binary: false
+// body-hash: 1c413d8359a6
+
+NPC body.png 46 39
+if (created) {
+  showcharacter;
+  setcharprop #3,head5.png;
+  setcharprop #C0,orange;
+  setcharprop #C1,white;
+  setcharprop #2,shield2.gif;
+  shieldpower = 3;
+  dir = 1;
+  setcharani idle,;
+  setani walk1;
+  dontblock;
+  drawoverplayer;
+}
+if (timeout) {
+  this.dx = playerx - x;
+  this.dy = playery - y;
+  if (this.dx > 0) x += 0.2;
+  if (this.dx < 0) x -= 0.2;
+  setcoloreffect 0.1,0.2,0.3,0.4;
+}
+NPCEND
+
+// ===== synthetic/chars/npc_058 =====
+// synthetic: true
+// header: NPC body.png 56 54
+// recovered-from-binary: false
+// body-hash: 3c7714a9af96
+
+NPC body.png 56 54
+if (created) {
+  showcharacter;
+  setcharprop #3,head2.png;
+  setcharprop #C0,orange;
+  setcharprop #C1,white;
+  setcharprop #2,shield1.gif;
+  shieldpower = 3;
+  dir = 2;
+  setcharani idle,;
+  setani walk2;
+  dontblock;
+  drawoverplayer;
+}
+if (timeout) {
+  this.dx = playerx - x;
+  this.dy = playery - y;
+  if (this.dx > 0) x += 0.2;
+  if (this.dx < 0) x -= 0.2;
+  setcoloreffect 0.1,0.2,0.3,0.4;
+}
+NPCEND
+
+// ===== synthetic/chars/npc_063 =====
+// synthetic: true
+// header: NPC body.png 6 9
+// recovered-from-binary: false
+// body-hash: 3c7d8fab7934
+
+NPC body.png 6 9
+if (created) {
+  showcharacter;
+  setcharprop #3,head7.png;
+  setcharprop #C0,orange;
+  setcharprop #C1,white;
+  setcharprop #2,shield0.gif;
+  shieldpower = 3;
+  dir = 3;
+  setcharani idle,;
+  setani walk3;
+  dontblock;
+  drawoverplayer;
+}
+if (timeout) {
+  this.dx = playerx - x;
+  this.dy = playery - y;
+  if (this.dx > 0) x += 0.2;
+  if (this.dx < 0) x -= 0.2;
+  setcoloreffect 0.1,0.2,0.3,0.4;
+}
+NPCEND
+
+// ===== synthetic/chars/npc_068 =====
+// synthetic: true
+// header: NPC body.png 16 24
+// recovered-from-binary: false
+// body-hash: 555600284c3b
+
+NPC body.png 16 24
+if (created) {
+  showcharacter;
+  setcharprop #3,head4.png;
+  setcharprop #C0,orange;
+  setcharprop #C1,white;
+  setcharprop #2,shield2.gif;
+  shieldpower = 3;
+  dir = 0;
+  setcharani idle,;
+  setani walk0;
+  dontblock;
+  drawoverplayer;
+}
+if (timeout) {
+  this.dx = playerx - x;
+  this.dy = playery - y;
+  if (this.dx > 0) x += 0.2;
+  if (this.dx < 0) x -= 0.2;
+  setcoloreffect 0.1,0.2,0.3,0.4;
+}
+NPCEND
+
+// ===== synthetic/chars/npc_073 =====
+// synthetic: true
+// header: NPC body.png 26 39
+// recovered-from-binary: false
+// body-hash: 45a17fa1bb38
+
+NPC body.png 26 39
+if (created) {
+  showcharacter;
+  setcharprop #3,head1.png;
+  setcharprop #C0,orange;
+  setcharprop #C1,white;
+  setcharprop #2,shield1.gif;
+  shieldpower = 3;
+  dir = 1;
+  setcharani idle,;
+  setani walk1;
+  dontblock;
+  drawoverplayer;
+}
+if (timeout) {
+  this.dx = playerx - x;
+  this.dy = playery - y;
+  if (this.dx > 0) x += 0.2;
+  if (this.dx < 0) x -= 0.2;
+  setcoloreffect 0.1,0.2,0.3,0.4;
+}
+NPCEND
+
+// ===== synthetic/chars/npc_078 =====
+// synthetic: true
+// header: NPC body.png 36 54
+// recovered-from-binary: false
+// body-hash: a736d2c3583f
+
+NPC body.png 36 54
+if (created) {
+  showcharacter;
+  setcharprop #3,head6.png;
+  setcharprop #C0,orange;
+  setcharprop #C1,white;
+  setcharprop #2,shield0.gif;
+  shieldpower = 3;
+  dir = 2;
+  setcharani idle,;
+  setani walk2;
+  dontblock;
+  drawoverplayer;
+}
+if (timeout) {
+  this.dx = playerx - x;
+  this.dy = playery - y;
+  if (this.dx > 0) x += 0.2;
+  if (this.dx < 0) x -= 0.2;
+  setcoloreffect 0.1,0.2,0.3,0.4;
+}
+NPCEND
+
+// ===== synthetic/chars/npc_083 =====
+// synthetic: true
+// header: NPC body.png 46 9
+// recovered-from-binary: false
+// body-hash: c199579b0023
+
+NPC body.png 46 9
+if (created) {
+  showcharacter;
+  setcharprop #3,head3.png;
+  setcharprop #C0,orange;
+  setcharprop #C1,white;
+  setcharprop #2,shield2.gif;
+  shieldpower = 3;
+  dir = 3;
+  setcharani idle,;
+  setani walk3;
+  dontblock;
+  drawoverplayer;
+}
+if (timeout) {
+  this.dx = playerx - x;
+  this.dy = playery - y;
+  if (this.dx > 0) x += 0.2;
+  if (this.dx < 0) x -= 0.2;
+  setcoloreffect 0.1,0.2,0.3,0.4;
+}
+NPCEND
+
+// ===== synthetic/chars/npc_088 =====
+// synthetic: true
+// header: NPC body.png 56 24
+// recovered-from-binary: false
+// body-hash: 2d38fe571daa
+
+NPC body.png 56 24
+if (created) {
+  showcharacter;
+  setcharprop #3,head0.png;
+  setcharprop #C0,orange;
+  setcharprop #C1,white;
+  setcharprop #2,shield1.gif;
+  shieldpower = 3;
+  dir = 0;
+  setcharani idle,;
+  setani walk0;
+  dontblock;
+  drawoverplayer;
+}
+if (timeout) {
+  this.dx = playerx - x;
+  this.dy = playery - y;
+  if (this.dx > 0) x += 0.2;
+  if (this.dx < 0) x -= 0.2;
+  setcoloreffect 0.1,0.2,0.3,0.4;
+}
+NPCEND
+
+// ===== synthetic/chars/npc_093 =====
+// synthetic: true
+// header: NPC body.png 6 39
+// recovered-from-binary: false
+// body-hash: 8ca18dd4478c
+
+NPC body.png 6 39
+if (created) {
+  showcharacter;
+  setcharprop #3,head5.png;
+  setcharprop #C0,orange;
+  setcharprop #C1,white;
+  setcharprop #2,shield0.gif;
+  shieldpower = 3;
+  dir = 1;
+  setcharani idle,;
+  setani walk1;
+  dontblock;
+  drawoverplayer;
+}
+if (timeout) {
+  this.dx = playerx - x;
+  this.dy = playery - y;
+  if (this.dx > 0) x += 0.2;
+  if (this.dx < 0) x -= 0.2;
+  setcoloreffect 0.1,0.2,0.3,0.4;
+}
+NPCEND
+
+// ===== synthetic/chars/npc_098 =====
+// synthetic: true
+// header: NPC body.png 16 54
+// recovered-from-binary: false
+// body-hash: 5f76b955bf6a
+
+NPC body.png 16 54
+if (created) {
+  showcharacter;
+  setcharprop #3,head2.png;
+  setcharprop #C0,orange;
+  setcharprop #C1,white;
+  setcharprop #2,shield2.gif;
+  shieldpower = 3;
+  dir = 2;
+  setcharani idle,;
+  setani walk2;
+  dontblock;
+  drawoverplayer;
+}
+if (timeout) {
+  this.dx = playerx - x;
+  this.dy = playery - y;
+  if (this.dx > 0) x += 0.2;
+  if (this.dx < 0) x -= 0.2;
+  setcoloreffect 0.1,0.2,0.3,0.4;
+}
+NPCEND
+
+// ===== synthetic/misc/with_sleep_003 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: b3f8d3f22df4
+
+NPC - 0 0
+if (playertouchsme) {
+  if (hassynkey3) {
+    message open-3;
+  } else {
+    set hassynkey3;
+    setplayerprop #c,yes;
+    freezeplayer 0.5;
+  }
+  with (this) {
+    this.t = 3;
+    sleep 0.05;
+    this.t++;
+  }
+}
+if (timeout) {
+  unset hassynkey3;
+  show;
+}
+NPCEND
+
+// ===== synthetic/misc/with_sleep_008 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 0fcd103db2d2
+
+NPC - 0 0
+if (playertouchsme) {
+  if (hassynkey8) {
+    message open-8;
+  } else {
+    set hassynkey8;
+    setplayerprop #c,yes;
+    freezeplayer 0.5;
+  }
+  with (this) {
+    this.t = 8;
+    sleep 0.05;
+    this.t++;
+  }
+}
+if (timeout) {
+  unset hassynkey8;
+  show;
+}
+NPCEND
+
+// ===== synthetic/misc/with_sleep_013 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 720a401629d5
+
+NPC - 0 0
+if (playertouchsme) {
+  if (hassynkey13) {
+    message open-13;
+  } else {
+    set hassynkey13;
+    setplayerprop #c,yes;
+    freezeplayer 0.5;
+  }
+  with (this) {
+    this.t = 13;
+    sleep 0.05;
+    this.t++;
+  }
+}
+if (timeout) {
+  unset hassynkey13;
+  show;
+}
+NPCEND
+
+// ===== synthetic/misc/with_sleep_018 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 468a0c66c585
+
+NPC - 0 0
+if (playertouchsme) {
+  if (hassynkey18) {
+    message open-18;
+  } else {
+    set hassynkey18;
+    setplayerprop #c,yes;
+    freezeplayer 0.5;
+  }
+  with (this) {
+    this.t = 18;
+    sleep 0.05;
+    this.t++;
+  }
+}
+if (timeout) {
+  unset hassynkey18;
+  show;
+}
+NPCEND
+
+// ===== synthetic/misc/with_sleep_023 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: a95806f43be8
+
+NPC - 0 0
+if (playertouchsme) {
+  if (hassynkey23) {
+    message open-23;
+  } else {
+    set hassynkey23;
+    setplayerprop #c,yes;
+    freezeplayer 0.5;
+  }
+  with (this) {
+    this.t = 23;
+    sleep 0.05;
+    this.t++;
+  }
+}
+if (timeout) {
+  unset hassynkey23;
+  show;
+}
+NPCEND
+
+// ===== synthetic/misc/with_sleep_028 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: f3e25d0a741b
+
+NPC - 0 0
+if (playertouchsme) {
+  if (hassynkey28) {
+    message open-28;
+  } else {
+    set hassynkey28;
+    setplayerprop #c,yes;
+    freezeplayer 0.5;
+  }
+  with (this) {
+    this.t = 28;
+    sleep 0.05;
+    this.t++;
+  }
+}
+if (timeout) {
+  unset hassynkey28;
+  show;
+}
+NPCEND
+
+// ===== synthetic/misc/with_sleep_033 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: a3417f3722df
+
+NPC - 0 0
+if (playertouchsme) {
+  if (hassynkey33) {
+    message open-33;
+  } else {
+    set hassynkey33;
+    setplayerprop #c,yes;
+    freezeplayer 0.5;
+  }
+  with (this) {
+    this.t = 33;
+    sleep 0.05;
+    this.t++;
+  }
+}
+if (timeout) {
+  unset hassynkey33;
+  show;
+}
+NPCEND
+
+// ===== synthetic/misc/with_sleep_038 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 795deb427cbc
+
+NPC - 0 0
+if (playertouchsme) {
+  if (hassynkey38) {
+    message open-38;
+  } else {
+    set hassynkey38;
+    setplayerprop #c,yes;
+    freezeplayer 0.5;
+  }
+  with (this) {
+    this.t = 38;
+    sleep 0.05;
+    this.t++;
+  }
+}
+if (timeout) {
+  unset hassynkey38;
+  show;
+}
+NPCEND
+
+// ===== synthetic/misc/with_sleep_043 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 2a094e167ba5
+
+NPC - 0 0
+if (playertouchsme) {
+  if (hassynkey43) {
+    message open-43;
+  } else {
+    set hassynkey43;
+    setplayerprop #c,yes;
+    freezeplayer 0.5;
+  }
+  with (this) {
+    this.t = 43;
+    sleep 0.05;
+    this.t++;
+  }
+}
+if (timeout) {
+  unset hassynkey43;
+  show;
+}
+NPCEND
+
+// ===== synthetic/misc/with_sleep_048 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 5eccbaac0141
+
+NPC - 0 0
+if (playertouchsme) {
+  if (hassynkey48) {
+    message open-48;
+  } else {
+    set hassynkey48;
+    setplayerprop #c,yes;
+    freezeplayer 0.5;
+  }
+  with (this) {
+    this.t = 48;
+    sleep 0.05;
+    this.t++;
+  }
+}
+if (timeout) {
+  unset hassynkey48;
+  show;
+}
+NPCEND
+
+// ===== synthetic/misc/with_sleep_053 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 6a620fafe670
+
+NPC - 0 0
+if (playertouchsme) {
+  if (hassynkey53) {
+    message open-53;
+  } else {
+    set hassynkey53;
+    setplayerprop #c,yes;
+    freezeplayer 0.5;
+  }
+  with (this) {
+    this.t = 53;
+    sleep 0.05;
+    this.t++;
+  }
+}
+if (timeout) {
+  unset hassynkey53;
+  show;
+}
+NPCEND
+
+// ===== synthetic/misc/with_sleep_058 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: ced2578ecce8
+
+NPC - 0 0
+if (playertouchsme) {
+  if (hassynkey58) {
+    message open-58;
+  } else {
+    set hassynkey58;
+    setplayerprop #c,yes;
+    freezeplayer 0.5;
+  }
+  with (this) {
+    this.t = 58;
+    sleep 0.05;
+    this.t++;
+  }
+}
+if (timeout) {
+  unset hassynkey58;
+  show;
+}
+NPCEND
+
+// ===== synthetic/effects/blast_003 =====
+// synthetic: true
+// header: NPC bomb.png 0 0
+// recovered-from-binary: false
+// body-hash: 6fdb4a343bf0
+
+NPC bomb.png 0 0
+if (weaponfired) {
+  putexplosion 1,x+1,y+1;
+  putexplosion2 2,x,y;
+  hitobjects;
+  hurt 1;
+}
+if (exploded) {
+  hide;
+  this.r = random(0,100);
+  if (this.r < 20) {
+    putcomp 3,x,y;
+    hitcompu;
+  }
+}
+if (created) {
+  putnpc syn3.png,body3.txt,3,3;
+}
+NPCEND
+
+// ===== synthetic/effects/blast_008 =====
+// synthetic: true
+// header: NPC bomb.png 0 0
+// recovered-from-binary: false
+// body-hash: 1033e96ab3a3
+
+NPC bomb.png 0 0
+if (weaponfired) {
+  putexplosion 1,x+1,y+1;
+  putexplosion2 2,x,y;
+  hitobjects;
+  hurt 3;
+}
+if (exploded) {
+  hide;
+  this.r = random(0,100);
+  if (this.r < 20) {
+    putcomp 3,x,y;
+    hitcompu;
+  }
+}
+if (created) {
+  putnpc syn8.png,body8.txt,8,8;
+}
+NPCEND
+
+// ===== synthetic/effects/blast_013 =====
+// synthetic: true
+// header: NPC bomb.png 0 0
+// recovered-from-binary: false
+// body-hash: 38c06b54272e
+
+NPC bomb.png 0 0
+if (weaponfired) {
+  putexplosion 1,x+1,y+1;
+  putexplosion2 2,x,y;
+  hitobjects;
+  hurt 2;
+}
+if (exploded) {
+  hide;
+  this.r = random(0,100);
+  if (this.r < 20) {
+    putcomp 3,x,y;
+    hitcompu;
+  }
+}
+if (created) {
+  putnpc syn3.png,body3.txt,3,3;
+}
+NPCEND
+
+// ===== synthetic/effects/blast_018 =====
+// synthetic: true
+// header: NPC bomb.png 0 0
+// recovered-from-binary: false
+// body-hash: 1c9bd047e200
+
+NPC bomb.png 0 0
+if (weaponfired) {
+  putexplosion 1,x+1,y+1;
+  putexplosion2 2,x,y;
+  hitobjects;
+  hurt 1;
+}
+if (exploded) {
+  hide;
+  this.r = random(0,100);
+  if (this.r < 20) {
+    putcomp 3,x,y;
+    hitcompu;
+  }
+}
+if (created) {
+  putnpc syn8.png,body8.txt,8,8;
+}
+NPCEND
+
+// ===== synthetic/effects/blast_023 =====
+// synthetic: true
+// header: NPC bomb.png 0 0
+// recovered-from-binary: false
+// body-hash: a02ec081cdcf
+
+NPC bomb.png 0 0
+if (weaponfired) {
+  putexplosion 1,x+1,y+1;
+  putexplosion2 2,x,y;
+  hitobjects;
+  hurt 3;
+}
+if (exploded) {
+  hide;
+  this.r = random(0,100);
+  if (this.r < 20) {
+    putcomp 3,x,y;
+    hitcompu;
+  }
+}
+if (created) {
+  putnpc syn3.png,body3.txt,3,3;
+}
+NPCEND
+
+// ===== synthetic/effects/blast_028 =====
+// synthetic: true
+// header: NPC bomb.png 0 0
+// recovered-from-binary: false
+// body-hash: 19057fad8615
+
+NPC bomb.png 0 0
+if (weaponfired) {
+  putexplosion 1,x+1,y+1;
+  putexplosion2 2,x,y;
+  hitobjects;
+  hurt 2;
+}
+if (exploded) {
+  hide;
+  this.r = random(0,100);
+  if (this.r < 20) {
+    putcomp 3,x,y;
+    hitcompu;
+  }
+}
+if (created) {
+  putnpc syn8.png,body8.txt,8,8;
+}
+NPCEND
+
+// ===== synthetic/effects/blast_033 =====
+// synthetic: true
+// header: NPC bomb.png 0 0
+// recovered-from-binary: false
+// body-hash: 6fdb4a343bf0
+
+NPC bomb.png 0 0
+if (weaponfired) {
+  putexplosion 1,x+1,y+1;
+  putexplosion2 2,x,y;
+  hitobjects;
+  hurt 1;
+}
+if (exploded) {
+  hide;
+  this.r = random(0,100);
+  if (this.r < 20) {
+    putcomp 3,x,y;
+    hitcompu;
+  }
+}
+if (created) {
+  putnpc syn3.png,body3.txt,3,3;
+}
+NPCEND
+
+// ===== synthetic/effects/blast_038 =====
+// synthetic: true
+// header: NPC bomb.png 0 0
+// recovered-from-binary: false
+// body-hash: 1033e96ab3a3
+
+NPC bomb.png 0 0
+if (weaponfired) {
+  putexplosion 1,x+1,y+1;
+  putexplosion2 2,x,y;
+  hitobjects;
+  hurt 3;
+}
+if (exploded) {
+  hide;
+  this.r = random(0,100);
+  if (this.r < 20) {
+    putcomp 3,x,y;
+    hitcompu;
+  }
+}
+if (created) {
+  putnpc syn8.png,body8.txt,8,8;
+}
+NPCEND
+
+// ===== synthetic/effects/blast_043 =====
+// synthetic: true
+// header: NPC bomb.png 0 0
+// recovered-from-binary: false
+// body-hash: 38c06b54272e
+
+NPC bomb.png 0 0
+if (weaponfired) {
+  putexplosion 1,x+1,y+1;
+  putexplosion2 2,x,y;
+  hitobjects;
+  hurt 2;
+}
+if (exploded) {
+  hide;
+  this.r = random(0,100);
+  if (this.r < 20) {
+    putcomp 3,x,y;
+    hitcompu;
+  }
+}
+if (created) {
+  putnpc syn3.png,body3.txt,3,3;
+}
+NPCEND
+
+// ===== synthetic/effects/blast_048 =====
+// synthetic: true
+// header: NPC bomb.png 0 0
+// recovered-from-binary: false
+// body-hash: 1c9bd047e200
+
+NPC bomb.png 0 0
+if (weaponfired) {
+  putexplosion 1,x+1,y+1;
+  putexplosion2 2,x,y;
+  hitobjects;
+  hurt 1;
+}
+if (exploded) {
+  hide;
+  this.r = random(0,100);
+  if (this.r < 20) {
+    putcomp 3,x,y;
+    hitcompu;
+  }
+}
+if (created) {
+  putnpc syn8.png,body8.txt,8,8;
+}
+NPCEND
+
+// ===== synthetic/effects/blast_053 =====
+// synthetic: true
+// header: NPC bomb.png 0 0
+// recovered-from-binary: false
+// body-hash: a02ec081cdcf
+
+NPC bomb.png 0 0
+if (weaponfired) {
+  putexplosion 1,x+1,y+1;
+  putexplosion2 2,x,y;
+  hitobjects;
+  hurt 3;
+}
+if (exploded) {
+  hide;
+  this.r = random(0,100);
+  if (this.r < 20) {
+    putcomp 3,x,y;
+    hitcompu;
+  }
+}
+if (created) {
+  putnpc syn3.png,body3.txt,3,3;
+}
+NPCEND
+
+// ===== synthetic/effects/blast_058 =====
+// synthetic: true
+// header: NPC bomb.png 0 0
+// recovered-from-binary: false
+// body-hash: 19057fad8615
+
+NPC bomb.png 0 0
+if (weaponfired) {
+  putexplosion 1,x+1,y+1;
+  putexplosion2 2,x,y;
+  hitobjects;
+  hurt 2;
+}
+if (exploded) {
+  hide;
+  this.r = random(0,100);
+  if (this.r < 20) {
+    putcomp 3,x,y;
+    hitcompu;
+  }
+}
+if (created) {
+  putnpc syn8.png,body8.txt,8,8;
+}
+NPCEND
+
+// ===== synthetic/effects/blast_063 =====
+// synthetic: true
+// header: NPC bomb.png 0 0
+// recovered-from-binary: false
+// body-hash: 6fdb4a343bf0
+
+NPC bomb.png 0 0
+if (weaponfired) {
+  putexplosion 1,x+1,y+1;
+  putexplosion2 2,x,y;
+  hitobjects;
+  hurt 1;
+}
+if (exploded) {
+  hide;
+  this.r = random(0,100);
+  if (this.r < 20) {
+    putcomp 3,x,y;
+    hitcompu;
+  }
+}
+if (created) {
+  putnpc syn3.png,body3.txt,3,3;
+}
+NPCEND
+
+// ===== synthetic/effects/blast_068 =====
+// synthetic: true
+// header: NPC bomb.png 0 0
+// recovered-from-binary: false
+// body-hash: 1033e96ab3a3
+
+NPC bomb.png 0 0
+if (weaponfired) {
+  putexplosion 1,x+1,y+1;
+  putexplosion2 2,x,y;
+  hitobjects;
+  hurt 3;
+}
+if (exploded) {
+  hide;
+  this.r = random(0,100);
+  if (this.r < 20) {
+    putcomp 3,x,y;
+    hitcompu;
+  }
+}
+if (created) {
+  putnpc syn8.png,body8.txt,8,8;
+}
+NPCEND
+
+// ===== synthetic/effects/blast_073 =====
+// synthetic: true
+// header: NPC bomb.png 0 0
+// recovered-from-binary: false
+// body-hash: 38c06b54272e
+
+NPC bomb.png 0 0
+if (weaponfired) {
+  putexplosion 1,x+1,y+1;
+  putexplosion2 2,x,y;
+  hitobjects;
+  hurt 2;
+}
+if (exploded) {
+  hide;
+  this.r = random(0,100);
+  if (this.r < 20) {
+    putcomp 3,x,y;
+    hitcompu;
+  }
+}
+if (created) {
+  putnpc syn3.png,body3.txt,3,3;
+}
+NPCEND
+
+// ===== synthetic/effects/blast_078 =====
+// synthetic: true
+// header: NPC bomb.png 0 0
+// recovered-from-binary: false
+// body-hash: 1c9bd047e200
+
+NPC bomb.png 0 0
+if (weaponfired) {
+  putexplosion 1,x+1,y+1;
+  putexplosion2 2,x,y;
+  hitobjects;
+  hurt 1;
+}
+if (exploded) {
+  hide;
+  this.r = random(0,100);
+  if (this.r < 20) {
+    putcomp 3,x,y;
+    hitcompu;
+  }
+}
+if (created) {
+  putnpc syn8.png,body8.txt,8,8;
+}
+NPCEND
+
+// ===== synthetic/text/talk_003 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 125cc82df394
+
+NPC - 0 0
+if (playersays) {
+  say2 synthetic line 3;
+  say 2;
+  showtext 1,3,3,Arial,syn-3;
+  wraptext 12," ",#s(this.label);
+  setstring this.label,hello3;
+  message #s(this.label);
+  sendtoserver ping,3;
+}
+NPCEND
+
+// ===== synthetic/text/talk_008 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: d626c2e22f39
+
+NPC - 0 0
+if (playersays) {
+  say2 synthetic line 8;
+  say 2;
+  showtext 1,8,8,Arial,syn-8;
+  wraptext 12," ",#s(this.label);
+  setstring this.label,hello8;
+  message #s(this.label);
+  sendtoserver ping,8;
+}
+NPCEND
+
+// ===== synthetic/text/talk_013 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 034cc91a7c86
+
+NPC - 0 0
+if (playersays) {
+  say2 synthetic line 13;
+  say 2;
+  showtext 1,13,13,Arial,syn-13;
+  wraptext 12," ",#s(this.label);
+  setstring this.label,hello13;
+  message #s(this.label);
+  sendtoserver ping,13;
+}
+NPCEND
+
+// ===== synthetic/text/talk_018 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 9d79b82b3d90
+
+NPC - 0 0
+if (playersays) {
+  say2 synthetic line 18;
+  say 2;
+  showtext 1,18,18,Arial,syn-18;
+  wraptext 12," ",#s(this.label);
+  setstring this.label,hello18;
+  message #s(this.label);
+  sendtoserver ping,18;
+}
+NPCEND
+
+// ===== synthetic/text/talk_023 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 675833e26ff7
+
+NPC - 0 0
+if (playersays) {
+  say2 synthetic line 23;
+  say 2;
+  showtext 1,3,3,Arial,syn-23;
+  wraptext 12," ",#s(this.label);
+  setstring this.label,hello23;
+  message #s(this.label);
+  sendtoserver ping,23;
+}
+NPCEND
+
+// ===== synthetic/text/talk_028 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 37fcac3fa4f0
+
+NPC - 0 0
+if (playersays) {
+  say2 synthetic line 28;
+  say 2;
+  showtext 1,8,8,Arial,syn-28;
+  wraptext 12," ",#s(this.label);
+  setstring this.label,hello28;
+  message #s(this.label);
+  sendtoserver ping,28;
+}
+NPCEND
+
+// ===== synthetic/text/talk_033 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 595776b24865
+
+NPC - 0 0
+if (playersays) {
+  say2 synthetic line 33;
+  say 2;
+  showtext 1,13,13,Arial,syn-33;
+  wraptext 12," ",#s(this.label);
+  setstring this.label,hello33;
+  message #s(this.label);
+  sendtoserver ping,33;
+}
+NPCEND
+
+// ===== synthetic/text/talk_038 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: ee673c056717
+
+NPC - 0 0
+if (playersays) {
+  say2 synthetic line 38;
+  say 2;
+  showtext 1,18,18,Arial,syn-38;
+  wraptext 12," ",#s(this.label);
+  setstring this.label,hello38;
+  message #s(this.label);
+  sendtoserver ping,38;
+}
+NPCEND
+
+// ===== synthetic/text/talk_043 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 7378ad68d7bb
+
+NPC - 0 0
+if (playersays) {
+  say2 synthetic line 43;
+  say 2;
+  showtext 1,3,3,Arial,syn-43;
+  wraptext 12," ",#s(this.label);
+  setstring this.label,hello43;
+  message #s(this.label);
+  sendtoserver ping,43;
+}
+NPCEND
+
+// ===== synthetic/text/talk_048 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 6690f66c6050
+
+NPC - 0 0
+if (playersays) {
+  say2 synthetic line 48;
+  say 2;
+  showtext 1,8,8,Arial,syn-48;
+  wraptext 12," ",#s(this.label);
+  setstring this.label,hello48;
+  message #s(this.label);
+  sendtoserver ping,48;
+}
+NPCEND
+
+// ===== synthetic/text/talk_053 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 644772e87442
+
+NPC - 0 0
+if (playersays) {
+  say2 synthetic line 53;
+  say 2;
+  showtext 1,13,13,Arial,syn-53;
+  wraptext 12," ",#s(this.label);
+  setstring this.label,hello53;
+  message #s(this.label);
+  sendtoserver ping,53;
+}
+NPCEND
+
+// ===== synthetic/text/talk_058 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: f6b7c31ab206
+
+NPC - 0 0
+if (playersays) {
+  say2 synthetic line 58;
+  say 2;
+  showtext 1,18,18,Arial,syn-58;
+  wraptext 12," ",#s(this.label);
+  setstring this.label,hello58;
+  message #s(this.label);
+  sendtoserver ping,58;
+}
+NPCEND
+
+// ===== synthetic/level/scan_tiles_003 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: b5ac35cf2aa5
+
+NPC - 0 0
+if (playerenters) {
+  this.i = 0;
+  for (this.i=0;this.i<64;this.i++) {
+    this.cx = (this.i%8);
+    this.cy = int(this.i/8);
+    this.ct = tiles[this.cx,this.cy];
+    if (this.ct == 1003) {
+      showimg 203,tilemark.png,this.cx,this.cy;
+    }
+  }
+}
+function dist3() {
+  this.distx = abs(playerx-x);
+  this.disty = abs(playery-y);
+}
+if (timeout) {
+  dist3();
+  if (this.distx + this.disty < 8) {
+    if (!onwall(x+1.5,y+3)) x += 0.1;
+  }
+}
+NPCEND
+
+// ===== synthetic/level/scan_tiles_008 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: e7e7deb26d6e
+
+NPC - 0 0
+if (playerenters) {
+  this.i = 0;
+  for (this.i=0;this.i<64;this.i++) {
+    this.cx = (this.i%8);
+    this.cy = int(this.i/8);
+    this.ct = tiles[this.cx,this.cy];
+    if (this.ct == 1008) {
+      showimg 208,tilemark.png,this.cx,this.cy;
+    }
+  }
+}
+function dist8() {
+  this.distx = abs(playerx-x);
+  this.disty = abs(playery-y);
+}
+if (timeout) {
+  dist8();
+  if (this.distx + this.disty < 8) {
+    if (!onwall(x+1.5,y+3)) x += 0.1;
+  }
+}
+NPCEND
+
+// ===== synthetic/level/scan_tiles_013 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 1aae1d2ce9ac
+
+NPC - 0 0
+if (playerenters) {
+  this.i = 0;
+  for (this.i=0;this.i<64;this.i++) {
+    this.cx = (this.i%8);
+    this.cy = int(this.i/8);
+    this.ct = tiles[this.cx,this.cy];
+    if (this.ct == 1013) {
+      showimg 213,tilemark.png,this.cx,this.cy;
+    }
+  }
+}
+function dist13() {
+  this.distx = abs(playerx-x);
+  this.disty = abs(playery-y);
+}
+if (timeout) {
+  dist13();
+  if (this.distx + this.disty < 8) {
+    if (!onwall(x+1.5,y+3)) x += 0.1;
+  }
+}
+NPCEND
+
+// ===== synthetic/level/scan_tiles_018 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 9fdf4abbd383
+
+NPC - 0 0
+if (playerenters) {
+  this.i = 0;
+  for (this.i=0;this.i<64;this.i++) {
+    this.cx = (this.i%8);
+    this.cy = int(this.i/8);
+    this.ct = tiles[this.cx,this.cy];
+    if (this.ct == 1018) {
+      showimg 218,tilemark.png,this.cx,this.cy;
+    }
+  }
+}
+function dist18() {
+  this.distx = abs(playerx-x);
+  this.disty = abs(playery-y);
+}
+if (timeout) {
+  dist18();
+  if (this.distx + this.disty < 8) {
+    if (!onwall(x+1.5,y+3)) x += 0.1;
+  }
+}
+NPCEND
+
+// ===== synthetic/level/scan_tiles_023 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: f30de0e92be0
+
+NPC - 0 0
+if (playerenters) {
+  this.i = 0;
+  for (this.i=0;this.i<64;this.i++) {
+    this.cx = (this.i%8);
+    this.cy = int(this.i/8);
+    this.ct = tiles[this.cx,this.cy];
+    if (this.ct == 1023) {
+      showimg 223,tilemark.png,this.cx,this.cy;
+    }
+  }
+}
+function dist23() {
+  this.distx = abs(playerx-x);
+  this.disty = abs(playery-y);
+}
+if (timeout) {
+  dist23();
+  if (this.distx + this.disty < 8) {
+    if (!onwall(x+1.5,y+3)) x += 0.1;
+  }
+}
+NPCEND
+
+// ===== synthetic/level/scan_tiles_028 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: ea3f87a85aab
+
+NPC - 0 0
+if (playerenters) {
+  this.i = 0;
+  for (this.i=0;this.i<64;this.i++) {
+    this.cx = (this.i%8);
+    this.cy = int(this.i/8);
+    this.ct = tiles[this.cx,this.cy];
+    if (this.ct == 1028) {
+      showimg 228,tilemark.png,this.cx,this.cy;
+    }
+  }
+}
+function dist28() {
+  this.distx = abs(playerx-x);
+  this.disty = abs(playery-y);
+}
+if (timeout) {
+  dist28();
+  if (this.distx + this.disty < 8) {
+    if (!onwall(x+1.5,y+3)) x += 0.1;
+  }
+}
+NPCEND
+
+// ===== synthetic/level/scan_tiles_033 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 967abbf0e680
+
+NPC - 0 0
+if (playerenters) {
+  this.i = 0;
+  for (this.i=0;this.i<64;this.i++) {
+    this.cx = (this.i%8);
+    this.cy = int(this.i/8);
+    this.ct = tiles[this.cx,this.cy];
+    if (this.ct == 1033) {
+      showimg 233,tilemark.png,this.cx,this.cy;
+    }
+  }
+}
+function dist33() {
+  this.distx = abs(playerx-x);
+  this.disty = abs(playery-y);
+}
+if (timeout) {
+  dist33();
+  if (this.distx + this.disty < 8) {
+    if (!onwall(x+1.5,y+3)) x += 0.1;
+  }
+}
+NPCEND
+
+// ===== synthetic/level/scan_tiles_038 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 58e89699bf88
+
+NPC - 0 0
+if (playerenters) {
+  this.i = 0;
+  for (this.i=0;this.i<64;this.i++) {
+    this.cx = (this.i%8);
+    this.cy = int(this.i/8);
+    this.ct = tiles[this.cx,this.cy];
+    if (this.ct == 1038) {
+      showimg 238,tilemark.png,this.cx,this.cy;
+    }
+  }
+}
+function dist38() {
+  this.distx = abs(playerx-x);
+  this.disty = abs(playery-y);
+}
+if (timeout) {
+  dist38();
+  if (this.distx + this.disty < 8) {
+    if (!onwall(x+1.5,y+3)) x += 0.1;
+  }
+}
+NPCEND
+
+// ===== synthetic/level/scan_tiles_043 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 6a3a494a7cba
+
+NPC - 0 0
+if (playerenters) {
+  this.i = 0;
+  for (this.i=0;this.i<64;this.i++) {
+    this.cx = (this.i%8);
+    this.cy = int(this.i/8);
+    this.ct = tiles[this.cx,this.cy];
+    if (this.ct == 1043) {
+      showimg 243,tilemark.png,this.cx,this.cy;
+    }
+  }
+}
+function dist43() {
+  this.distx = abs(playerx-x);
+  this.disty = abs(playery-y);
+}
+if (timeout) {
+  dist43();
+  if (this.distx + this.disty < 8) {
+    if (!onwall(x+1.5,y+3)) x += 0.1;
+  }
+}
+NPCEND
+
+// ===== synthetic/level/scan_tiles_048 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 29281ab9cf38
+
+NPC - 0 0
+if (playerenters) {
+  this.i = 0;
+  for (this.i=0;this.i<64;this.i++) {
+    this.cx = (this.i%8);
+    this.cy = int(this.i/8);
+    this.ct = tiles[this.cx,this.cy];
+    if (this.ct == 1048) {
+      showimg 248,tilemark.png,this.cx,this.cy;
+    }
+  }
+}
+function dist48() {
+  this.distx = abs(playerx-x);
+  this.disty = abs(playery-y);
+}
+if (timeout) {
+  dist48();
+  if (this.distx + this.disty < 8) {
+    if (!onwall(x+1.5,y+3)) x += 0.1;
+  }
+}
+NPCEND
+
+// ===== synthetic/clientside/cs_003 =====
+// synthetic: true
+// header: NPC cs.png 0 0
+// recovered-from-binary: false
+// body-hash: 17802982a8cc
+
+NPC cs.png 0 0
+//#CLIENTSIDE
+if (created) {
+  this.local = 3;
+  setimg syn3.png;
+  setimgpart sheet.png,3,0,16,32;
+  setshape 1,16,16;
+}
+if (timeout) {
+  timereverywhere;
+  this.local++;
+}
+NPCEND
+
+// ===== synthetic/clientside/cs_008 =====
+// synthetic: true
+// header: NPC cs.png 0 0
+// recovered-from-binary: false
+// body-hash: 6e3b1b0d0bfd
+
+NPC cs.png 0 0
+//#CLIENTSIDE
+if (created) {
+  this.local = 8;
+  setimg syn8.png;
+  setimgpart sheet.png,8,0,16,32;
+  setshape 1,16,16;
+}
+if (timeout) {
+  timereverywhere;
+  this.local++;
+}
+NPCEND
+
+// ===== synthetic/clientside/cs_013 =====
+// synthetic: true
+// header: NPC cs.png 0 0
+// recovered-from-binary: false
+// body-hash: b5deecbb37db
+
+NPC cs.png 0 0
+//#CLIENTSIDE
+if (created) {
+  this.local = 13;
+  setimg syn13.png;
+  setimgpart sheet.png,13,0,16,32;
+  setshape 1,16,16;
+}
+if (timeout) {
+  timereverywhere;
+  this.local++;
+}
+NPCEND
+
+// ===== synthetic/clientside/cs_018 =====
+// synthetic: true
+// header: NPC cs.png 0 0
+// recovered-from-binary: false
+// body-hash: 5da7007f7f19
+
+NPC cs.png 0 0
+//#CLIENTSIDE
+if (created) {
+  this.local = 18;
+  setimg syn18.png;
+  setimgpart sheet.png,18,0,16,32;
+  setshape 1,16,16;
+}
+if (timeout) {
+  timereverywhere;
+  this.local++;
+}
+NPCEND
+
+// ===== synthetic/clientside/cs_023 =====
+// synthetic: true
+// header: NPC cs.png 0 0
+// recovered-from-binary: false
+// body-hash: c4357b69e2a9
+
+NPC cs.png 0 0
+//#CLIENTSIDE
+if (created) {
+  this.local = 23;
+  setimg syn23.png;
+  setimgpart sheet.png,23,0,16,32;
+  setshape 1,16,16;
+}
+if (timeout) {
+  timereverywhere;
+  this.local++;
+}
+NPCEND
+
+// ===== synthetic/clientside/cs_028 =====
+// synthetic: true
+// header: NPC cs.png 0 0
+// recovered-from-binary: false
+// body-hash: 37a51b920613
+
+NPC cs.png 0 0
+//#CLIENTSIDE
+if (created) {
+  this.local = 28;
+  setimg syn28.png;
+  setimgpart sheet.png,28,0,16,32;
+  setshape 1,16,16;
+}
+if (timeout) {
+  timereverywhere;
+  this.local++;
+}
+NPCEND
+
+// ===== synthetic/modern/v21_003 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 87287589fb4b
+
+NPC - 0 0
+if (created) {
+  showimg2 3,a.png,1,2,3;
+  putnpc2 3,3,{hide;};
+  showtext2 3,1,2,3,Arial,b,hi3;
+  wraptext2 10," ",#s(a);
+  seteffectmode 0;
+}
+NPCEND
+
+// ===== synthetic/modern/v21_008 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: ec2af7d9a7f4
+
+NPC - 0 0
+if (created) {
+  showimg2 8,a.png,1,2,3;
+  putnpc2 3,3,{hide;};
+  showtext2 8,1,2,3,Arial,b,hi8;
+  wraptext2 10," ",#s(a);
+  seteffectmode 2;
+}
+NPCEND
+
+// ===== synthetic/modern/v21_013 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 709cb89593ca
+
+NPC - 0 0
+if (created) {
+  showimg2 13,a.png,1,2,3;
+  putnpc2 3,3,{hide;};
+  showtext2 13,1,2,3,Arial,b,hi13;
+  wraptext2 10," ",#s(a);
+  seteffectmode 1;
+}
+NPCEND
+
+// ===== synthetic/modern/v21_018 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 006b446ce60a
+
+NPC - 0 0
+if (created) {
+  showimg2 18,a.png,1,2,3;
+  putnpc2 3,3,{hide;};
+  showtext2 18,1,2,3,Arial,b,hi18;
+  wraptext2 10," ",#s(a);
+  seteffectmode 0;
+}
+NPCEND
+
+// ===== synthetic/modern/v21_023 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 546c23f2715d
+
+NPC - 0 0
+if (created) {
+  showimg2 23,a.png,1,2,3;
+  putnpc2 3,3,{hide;};
+  showtext2 23,1,2,3,Arial,b,hi23;
+  wraptext2 10," ",#s(a);
+  seteffectmode 2;
+}
+NPCEND
+
+// ===== synthetic/modern/v21_028 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 358527a156b5
+
+NPC - 0 0
+if (created) {
+  showimg2 28,a.png,1,2,3;
+  putnpc2 3,3,{hide;};
+  showtext2 28,1,2,3,Arial,b,hi28;
+  wraptext2 10," ",#s(a);
+  seteffectmode 1;
+}
+NPCEND
+
+// ===== synthetic/modern/v21_033 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 44f5bb03fd9a
+
+NPC - 0 0
+if (created) {
+  showimg2 33,a.png,1,2,3;
+  putnpc2 3,3,{hide;};
+  showtext2 33,1,2,3,Arial,b,hi33;
+  wraptext2 10," ",#s(a);
+  seteffectmode 0;
+}
+NPCEND
+
+// ===== synthetic/modern/v21_038 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 1536b4be6bed
+
+NPC - 0 0
+if (created) {
+  showimg2 38,a.png,1,2,3;
+  putnpc2 3,3,{hide;};
+  showtext2 38,1,2,3,Arial,b,hi38;
+  wraptext2 10," ",#s(a);
+  seteffectmode 2;
+}
+NPCEND
+
+// ===== synthetic/flow/branch_003 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 1179ddbec401
+
+NPC - 0 0
+if (created) {
+  this.hp = 8;
+  save;
+}
+if (playertouchsme) {
+  if (this.hp > 5) {
+    this.hp -= 1;
+    triggeraction 3,bump;
+  } else if (this.hp > 0) {
+    callnpc syn_helper_3,ping;
+  } else {
+    hide;
+    toweapons sword0;
+  }
+}
+function bump() {
+  this.bump = 1;
+  break;
+}
+NPCEND
+
+// ===== synthetic/flow/branch_008 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: c6468b946028
+
+NPC - 0 0
+if (created) {
+  this.hp = 13;
+  save;
+}
+if (playertouchsme) {
+  if (this.hp > 5) {
+    this.hp -= 1;
+    triggeraction 8,bump;
+  } else if (this.hp > 0) {
+    callnpc syn_helper_8,ping;
+  } else {
+    hide;
+    toweapons sword2;
+  }
+}
+function bump() {
+  this.bump = 1;
+  break;
+}
+NPCEND
+
+// ===== synthetic/flow/branch_013 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: a99260b87611
+
+NPC - 0 0
+if (created) {
+  this.hp = 8;
+  save;
+}
+if (playertouchsme) {
+  if (this.hp > 5) {
+    this.hp -= 1;
+    triggeraction 13,bump;
+  } else if (this.hp > 0) {
+    callnpc syn_helper_13,ping;
+  } else {
+    hide;
+    toweapons sword1;
+  }
+}
+function bump() {
+  this.bump = 1;
+  break;
+}
+NPCEND
+
+// ===== synthetic/flow/branch_018 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: a78b975b6398
+
+NPC - 0 0
+if (created) {
+  this.hp = 13;
+  save;
+}
+if (playertouchsme) {
+  if (this.hp > 5) {
+    this.hp -= 1;
+    triggeraction 18,bump;
+  } else if (this.hp > 0) {
+    callnpc syn_helper_18,ping;
+  } else {
+    hide;
+    toweapons sword0;
+  }
+}
+function bump() {
+  this.bump = 1;
+  break;
+}
+NPCEND
+
+// ===== synthetic/flow/branch_023 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 6ef7bbf4c20c
+
+NPC - 0 0
+if (created) {
+  this.hp = 8;
+  save;
+}
+if (playertouchsme) {
+  if (this.hp > 5) {
+    this.hp -= 1;
+    triggeraction 23,bump;
+  } else if (this.hp > 0) {
+    callnpc syn_helper_23,ping;
+  } else {
+    hide;
+    toweapons sword2;
+  }
+}
+function bump() {
+  this.bump = 1;
+  break;
+}
+NPCEND
+
+// ===== synthetic/flow/branch_028 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: e2cb63aece0a
+
+NPC - 0 0
+if (created) {
+  this.hp = 13;
+  save;
+}
+if (playertouchsme) {
+  if (this.hp > 5) {
+    this.hp -= 1;
+    triggeraction 28,bump;
+  } else if (this.hp > 0) {
+    callnpc syn_helper_28,ping;
+  } else {
+    hide;
+    toweapons sword1;
+  }
+}
+function bump() {
+  this.bump = 1;
+  break;
+}
+NPCEND
+
+// ===== synthetic/flow/branch_033 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: bf80df5db2fd
+
+NPC - 0 0
+if (created) {
+  this.hp = 8;
+  save;
+}
+if (playertouchsme) {
+  if (this.hp > 5) {
+    this.hp -= 1;
+    triggeraction 33,bump;
+  } else if (this.hp > 0) {
+    callnpc syn_helper_33,ping;
+  } else {
+    hide;
+    toweapons sword0;
+  }
+}
+function bump() {
+  this.bump = 1;
+  break;
+}
+NPCEND
+
+// ===== synthetic/flow/branch_038 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: e5312297ba2c
+
+NPC - 0 0
+if (created) {
+  this.hp = 13;
+  save;
+}
+if (playertouchsme) {
+  if (this.hp > 5) {
+    this.hp -= 1;
+    triggeraction 38,bump;
+  } else if (this.hp > 0) {
+    callnpc syn_helper_38,ping;
+  } else {
+    hide;
+    toweapons sword2;
+  }
+}
+function bump() {
+  this.bump = 1;
+  break;
+}
+NPCEND
+
+// ===== synthetic/flow/branch_043 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 2e3b34e67f53
+
+NPC - 0 0
+if (created) {
+  this.hp = 8;
+  save;
+}
+if (playertouchsme) {
+  if (this.hp > 5) {
+    this.hp -= 1;
+    triggeraction 43,bump;
+  } else if (this.hp > 0) {
+    callnpc syn_helper_43,ping;
+  } else {
+    hide;
+    toweapons sword1;
+  }
+}
+function bump() {
+  this.bump = 1;
+  break;
+}
+NPCEND
+
+// ===== synthetic/flow/branch_048 =====
+// synthetic: true
+// header: NPC - 0 0
+// recovered-from-binary: false
+// body-hash: 1872f04b151d
+
+NPC - 0 0
+if (created) {
+  this.hp = 13;
+  save;
+}
+if (playertouchsme) {
+  if (this.hp > 5) {
+    this.hp -= 1;
+    triggeraction 48,bump;
+  } else if (this.hp > 0) {
+    callnpc syn_helper_48,ping;
+  } else {
+    hide;
+    toweapons sword0;
+  }
+}
+function bump() {
+  this.bump = 1;
+  break;
+}
+NPCEND
+
+// ===== synthetic/warp/door_003 =====
+// synthetic: true
+// header: NPC door.png 30 30
+// recovered-from-binary: false
+// body-hash: 75be21a9a039
+
+NPC door.png 30 30
+if (playertouchsme) {
+  setlevel2 room3.nw,13,23;
+  message warped-3;
+}
+if (created) {
+  play click.wav;
+  playlooped loop3.mid;
+  seturllevel room3;
+}
+NPCEND
+
+// ===== synthetic/warp/door_008 =====
+// synthetic: true
+// header: NPC door.png 30 30
+// recovered-from-binary: false
+// body-hash: 27b8953c2adf
+
+NPC door.png 30 30
+if (playertouchsme) {
+  setlevel2 room8.nw,18,28;
+  message warped-8;
+}
+if (created) {
+  play click.wav;
+  playlooped loop0.mid;
+  seturllevel room8;
+}
+NPCEND
+
+// ===== synthetic/warp/door_013 =====
+// synthetic: true
+// header: NPC door.png 30 30
+// recovered-from-binary: false
+// body-hash: 6f795f82c436
+
+NPC door.png 30 30
+if (playertouchsme) {
+  setlevel2 room13.nw,23,33;
+  message warped-13;
+}
+if (created) {
+  play click.wav;
+  playlooped loop1.mid;
+  seturllevel room13;
+}
+NPCEND
+
+// ===== synthetic/warp/door_018 =====
+// synthetic: true
+// header: NPC door.png 30 30
+// recovered-from-binary: false
+// body-hash: 9b1f7677bd2e
+
+NPC door.png 30 30
+if (playertouchsme) {
+  setlevel2 room18.nw,28,38;
+  message warped-18;
+}
+if (created) {
+  play click.wav;
+  playlooped loop2.mid;
+  seturllevel room18;
+}
+NPCEND
+
+// ===== synthetic/warp/door_023 =====
+// synthetic: true
+// header: NPC door.png 30 30
+// recovered-from-binary: false
+// body-hash: f6c72df99656
+
+NPC door.png 30 30
+if (playertouchsme) {
+  setlevel2 room23.nw,13,23;
+  message warped-23;
+}
+if (created) {
+  play click.wav;
+  playlooped loop3.mid;
+  seturllevel room23;
+}
+NPCEND
+
+// ===== synthetic/warp/door_028 =====
+// synthetic: true
+// header: NPC door.png 30 30
+// recovered-from-binary: false
+// body-hash: a62cdb71b51f
+
+NPC door.png 30 30
+if (playertouchsme) {
+  setlevel2 room28.nw,18,28;
+  message warped-28;
+}
+if (created) {
+  play click.wav;
+  playlooped loop0.mid;
+  seturllevel room28;
+}
+NPCEND
+
+// ===== synthetic/warp/door_033 =====
+// synthetic: true
+// header: NPC door.png 30 30
+// recovered-from-binary: false
+// body-hash: b1b532e50ae4
+
+NPC door.png 30 30
+if (playertouchsme) {
+  setlevel2 room33.nw,23,33;
+  message warped-33;
+}
+if (created) {
+  play click.wav;
+  playlooped loop1.mid;
+  seturllevel room33;
+}
+NPCEND
+
+// ===== synthetic/warp/door_038 =====
+// synthetic: true
+// header: NPC door.png 30 30
+// recovered-from-binary: false
+// body-hash: 6dbe38fc0576
+
+NPC door.png 30 30
+if (playertouchsme) {
+  setlevel2 room38.nw,28,38;
+  message warped-38;
+}
+if (created) {
+  play click.wav;
+  playlooped loop2.mid;
+  seturllevel room38;
+}
+NPCEND
+
+// ===== synthetic/binary/pack_03 =====
+// synthetic: true
+// header: NPC - recovered 0 0
+// recovered-from-binary: true
+// body-hash: 76abf7fffed3
+
+NPC - recovered 0 0
+# syn3_0.png#if (created) { this.p=3; this.r=0; hide; }
+#!#//#CLIENTSIDE
+if (timeout) { this.t=1; showimg 337,dot.png,1,3; }
+#"#if (playertouchsme) { message bin-3-2; set synflag3_2; }
+##syn3_3.png#if (playerenters) { setstring this.s,p3r3; message #s(this.s); }
+#$#if (weaponfired) { putexplosion 1,x,y; }
+#%#function f3_5() { this.v=5; }
+if (created) { f3_5(); }
+#&syn3_6.png#if (timeout) { for (this.i=0;this.i<3;this.i++) this.n+=1; }
+#'#if (created) { with (this) { this.w=7; } }
+#(#if (exploded) { this.r=random(0,10); if (this.r<3) lay bombs; }
+#)syn3_9.png#if (created) { setarray this.a,2; this.a[0]=3; this.a[1]=9; }
+#*#if (playersays) { say2 pack 3 row 10; }
+#+#if (playerleaves) { hideimg 411; unset synflag3_11; }
+#
+NPCEND
+
+// ===== synthetic/binary/pack_08 =====
+// synthetic: true
+// header: NPC - recovered 0 0
+// recovered-from-binary: true
+// body-hash: 5e30eb37030e
+
+NPC - recovered 0 0
+( syn8_0.png#if (created) { this.p=8; this.r=0; hide; }
+(!#//#CLIENTSIDE
+if (timeout) { this.t=1; showimg 397,dot.png,1,8; }
+("#if (playertouchsme) { message bin-8-2; set synflag8_2; }
+(#syn8_3.png#if (playerenters) { setstring this.s,p8r3; message #s(this.s); }
+($#if (weaponfired) { putexplosion 1,x,y; }
+(%#function f8_5() { this.v=5; }
+if (created) { f8_5(); }
+(&syn8_6.png#if (timeout) { for (this.i=0;this.i<3;this.i++) this.n+=1; }
+('#if (created) { with (this) { this.w=7; } }
+((#if (exploded) { this.r=random(0,10); if (this.r<3) lay bombs; }
+()syn8_9.png#if (created) { setarray this.a,2; this.a[0]=8; this.a[1]=9; }
+(*#if (playersays) { say2 pack 8 row 10; }
+(+#if (playerleaves) { hideimg 411; unset synflag8_11; }
+#
+NPCEND
+
+// ===== synthetic/binary/pack_13 =====
+// synthetic: true
+// header: NPC - recovered 0 0
+// recovered-from-binary: true
+// body-hash: 98da836456ac
+
+NPC - recovered 0 0
+- syn13_0.png#if (created) { this.p=13; this.r=0; hide; }
+-!#//#CLIENTSIDE
+if (timeout) { this.t=1; showimg 457,dot.png,1,13; }
+-"#if (playertouchsme) { message bin-13-2; set synflag13_2; }
+-#syn13_3.png#if (playerenters) { setstring this.s,p13r3; message #s(this.s); }
+-$#if (weaponfired) { putexplosion 1,x,y; }
+-%#function f13_5() { this.v=5; }
+if (created) { f13_5(); }
+-&syn13_6.png#if (timeout) { for (this.i=0;this.i<3;this.i++) this.n+=1; }
+-'#if (created) { with (this) { this.w=7; } }
+-(#if (exploded) { this.r=random(0,10); if (this.r<3) lay bombs; }
+-)syn13_9.png#if (created) { setarray this.a,2; this.a[0]=13; this.a[1]=9; }
+-*#if (playersays) { say2 pack 13 row 10; }
+-+#if (playerleaves) { hideimg 411; unset synflag13_11; }
+#
+NPCEND
+
+// ===== synthetic/binary/pack_18 =====
+// synthetic: true
+// header: NPC - recovered 0 0
+// recovered-from-binary: true
+// body-hash: 36733158468c
+
+NPC - recovered 0 0
+2 syn18_0.png#if (created) { this.p=18; this.r=0; hide; }
+2!#//#CLIENTSIDE
+if (timeout) { this.t=1; showimg 517,dot.png,1,18; }
+2"#if (playertouchsme) { message bin-18-2; set synflag18_2; }
+2#syn18_3.png#if (playerenters) { setstring this.s,p18r3; message #s(this.s); }
+2$#if (weaponfired) { putexplosion 1,x,y; }
+2%#function f18_5() { this.v=5; }
+if (created) { f18_5(); }
+2&syn18_6.png#if (timeout) { for (this.i=0;this.i<3;this.i++) this.n+=1; }
+2'#if (created) { with (this) { this.w=7; } }
+2(#if (exploded) { this.r=random(0,10); if (this.r<3) lay bombs; }
+2)syn18_9.png#if (created) { setarray this.a,2; this.a[0]=18; this.a[1]=9; }
+2*#if (playersays) { say2 pack 18 row 10; }
+2+#if (playerleaves) { hideimg 411; unset synflag18_11; }
+#
+NPCEND
+
+// ===== synthetic/binary/pack_23 =====
+// synthetic: true
+// header: NPC - recovered 0 0
+// recovered-from-binary: true
+// body-hash: bde6a6b8e5f1
+
+NPC - recovered 0 0
+7 syn23_0.png#if (created) { this.p=23; this.r=0; hide; }
+7!#//#CLIENTSIDE
+if (timeout) { this.t=1; showimg 577,dot.png,1,23; }
+7"#if (playertouchsme) { message bin-23-2; set synflag23_2; }
+7#syn23_3.png#if (playerenters) { setstring this.s,p23r3; message #s(this.s); }
+7$#if (weaponfired) { putexplosion 1,x,y; }
+7%#function f23_5() { this.v=5; }
+if (created) { f23_5(); }
+7&syn23_6.png#if (timeout) { for (this.i=0;this.i<3;this.i++) this.n+=1; }
+7'#if (created) { with (this) { this.w=7; } }
+7(#if (exploded) { this.r=random(0,10); if (this.r<3) lay bombs; }
+7)syn23_9.png#if (created) { setarray this.a,2; this.a[0]=23; this.a[1]=9; }
+7*#if (playersays) { say2 pack 23 row 10; }
+7+#if (playerleaves) { hideimg 411; unset synflag23_11; }
+#
+NPCEND
+
+// ===== synthetic/volume/basic_0003 =====
+// synthetic: true
+// header: NPC - 3 0
+// recovered-from-binary: false
+// body-hash: ef7fb600c55d
+
+NPC - 3 0
+if (created) {
+  this.id = 3;
+  this.note = 9;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 103) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0008 =====
+// synthetic: true
+// header: NPC - 8 0
+// recovered-from-binary: false
+// body-hash: 35083184420f
+
+NPC - 8 0
+if (created) {
+  this.id = 8;
+  this.note = 24;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 108) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0013 =====
+// synthetic: true
+// header: NPC - 13 0
+// recovered-from-binary: false
+// body-hash: 48916a05fba9
+
+NPC - 13 0
+if (created) {
+  this.id = 13;
+  this.note = 39;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 113) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0018 =====
+// synthetic: true
+// header: NPC - 18 0
+// recovered-from-binary: false
+// body-hash: 23d2c5a2a69d
+
+NPC - 18 0
+if (created) {
+  this.id = 18;
+  this.note = 54;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 118) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0023 =====
+// synthetic: true
+// header: NPC - 23 0
+// recovered-from-binary: false
+// body-hash: d16265ca989c
+
+NPC - 23 0
+if (created) {
+  this.id = 23;
+  this.note = 69;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 123) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0028 =====
+// synthetic: true
+// header: NPC - 28 0
+// recovered-from-binary: false
+// body-hash: cb182b2f8248
+
+NPC - 28 0
+if (created) {
+  this.id = 28;
+  this.note = 84;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 128) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0033 =====
+// synthetic: true
+// header: NPC - 33 0
+// recovered-from-binary: false
+// body-hash: b900076a7e60
+
+NPC - 33 0
+if (created) {
+  this.id = 33;
+  this.note = 99;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 133) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0038 =====
+// synthetic: true
+// header: NPC - 38 0
+// recovered-from-binary: false
+// body-hash: dba505cbb8b6
+
+NPC - 38 0
+if (created) {
+  this.id = 38;
+  this.note = 114;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 138) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0043 =====
+// synthetic: true
+// header: NPC - 43 0
+// recovered-from-binary: false
+// body-hash: 346addf363b3
+
+NPC - 43 0
+if (created) {
+  this.id = 43;
+  this.note = 129;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 143) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0048 =====
+// synthetic: true
+// header: NPC - 48 0
+// recovered-from-binary: false
+// body-hash: ffc1d87a1329
+
+NPC - 48 0
+if (created) {
+  this.id = 48;
+  this.note = 144;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 148) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0053 =====
+// synthetic: true
+// header: NPC - 53 0
+// recovered-from-binary: false
+// body-hash: 1e5c3c4c76ee
+
+NPC - 53 0
+if (created) {
+  this.id = 53;
+  this.note = 159;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 153) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0058 =====
+// synthetic: true
+// header: NPC - 58 0
+// recovered-from-binary: false
+// body-hash: 13ab50f89bf8
+
+NPC - 58 0
+if (created) {
+  this.id = 58;
+  this.note = 174;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 158) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0063 =====
+// synthetic: true
+// header: NPC - 63 0
+// recovered-from-binary: false
+// body-hash: d072d8fadaad
+
+NPC - 63 0
+if (created) {
+  this.id = 63;
+  this.note = 189;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 163) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0068 =====
+// synthetic: true
+// header: NPC - 4 1
+// recovered-from-binary: false
+// body-hash: bd43111547cb
+
+NPC - 4 1
+if (created) {
+  this.id = 68;
+  this.note = 204;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 168) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0073 =====
+// synthetic: true
+// header: NPC - 9 1
+// recovered-from-binary: false
+// body-hash: e79d7223ee16
+
+NPC - 9 1
+if (created) {
+  this.id = 73;
+  this.note = 219;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 173) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0078 =====
+// synthetic: true
+// header: NPC - 14 1
+// recovered-from-binary: false
+// body-hash: 5463104e6a0c
+
+NPC - 14 1
+if (created) {
+  this.id = 78;
+  this.note = 234;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 178) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0083 =====
+// synthetic: true
+// header: NPC - 19 1
+// recovered-from-binary: false
+// body-hash: d87fe6a2e3dc
+
+NPC - 19 1
+if (created) {
+  this.id = 83;
+  this.note = 249;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 183) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0088 =====
+// synthetic: true
+// header: NPC - 24 1
+// recovered-from-binary: false
+// body-hash: 4c44e7b4eee4
+
+NPC - 24 1
+if (created) {
+  this.id = 88;
+  this.note = 264;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 188) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0093 =====
+// synthetic: true
+// header: NPC - 29 1
+// recovered-from-binary: false
+// body-hash: c51f965ca11e
+
+NPC - 29 1
+if (created) {
+  this.id = 93;
+  this.note = 279;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 193) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0098 =====
+// synthetic: true
+// header: NPC - 34 1
+// recovered-from-binary: false
+// body-hash: 9a90a029fefe
+
+NPC - 34 1
+if (created) {
+  this.id = 98;
+  this.note = 294;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 198) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0103 =====
+// synthetic: true
+// header: NPC - 39 1
+// recovered-from-binary: false
+// body-hash: 919bb551691d
+
+NPC - 39 1
+if (created) {
+  this.id = 103;
+  this.note = 309;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 203) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0108 =====
+// synthetic: true
+// header: NPC - 44 1
+// recovered-from-binary: false
+// body-hash: 3fad084e0788
+
+NPC - 44 1
+if (created) {
+  this.id = 108;
+  this.note = 324;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 208) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0113 =====
+// synthetic: true
+// header: NPC - 49 1
+// recovered-from-binary: false
+// body-hash: cc5c912bff22
+
+NPC - 49 1
+if (created) {
+  this.id = 113;
+  this.note = 339;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 213) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0118 =====
+// synthetic: true
+// header: NPC - 54 1
+// recovered-from-binary: false
+// body-hash: cedb33281413
+
+NPC - 54 1
+if (created) {
+  this.id = 118;
+  this.note = 354;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 218) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0123 =====
+// synthetic: true
+// header: NPC - 59 1
+// recovered-from-binary: false
+// body-hash: 87099eb9356c
+
+NPC - 59 1
+if (created) {
+  this.id = 123;
+  this.note = 369;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 223) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0128 =====
+// synthetic: true
+// header: NPC - 0 2
+// recovered-from-binary: false
+// body-hash: 68e7b8f6cd84
+
+NPC - 0 2
+if (created) {
+  this.id = 128;
+  this.note = 384;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 228) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0133 =====
+// synthetic: true
+// header: NPC - 5 2
+// recovered-from-binary: false
+// body-hash: 441ac06b574d
+
+NPC - 5 2
+if (created) {
+  this.id = 133;
+  this.note = 399;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 233) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0138 =====
+// synthetic: true
+// header: NPC - 10 2
+// recovered-from-binary: false
+// body-hash: a09590eaf0ca
+
+NPC - 10 2
+if (created) {
+  this.id = 138;
+  this.note = 414;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 238) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0143 =====
+// synthetic: true
+// header: NPC - 15 2
+// recovered-from-binary: false
+// body-hash: c4082e01b4b5
+
+NPC - 15 2
+if (created) {
+  this.id = 143;
+  this.note = 429;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 243) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0148 =====
+// synthetic: true
+// header: NPC - 20 2
+// recovered-from-binary: false
+// body-hash: 5ce0503ace08
+
+NPC - 20 2
+if (created) {
+  this.id = 148;
+  this.note = 444;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 248) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0153 =====
+// synthetic: true
+// header: NPC - 25 2
+// recovered-from-binary: false
+// body-hash: e58e9d40e827
+
+NPC - 25 2
+if (created) {
+  this.id = 153;
+  this.note = 459;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 253) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0158 =====
+// synthetic: true
+// header: NPC - 30 2
+// recovered-from-binary: false
+// body-hash: af24498088cc
+
+NPC - 30 2
+if (created) {
+  this.id = 158;
+  this.note = 474;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 258) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0163 =====
+// synthetic: true
+// header: NPC - 35 2
+// recovered-from-binary: false
+// body-hash: d96f7bc0ab93
+
+NPC - 35 2
+if (created) {
+  this.id = 163;
+  this.note = 489;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 263) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0168 =====
+// synthetic: true
+// header: NPC - 40 2
+// recovered-from-binary: false
+// body-hash: e6672d3c5fe5
+
+NPC - 40 2
+if (created) {
+  this.id = 168;
+  this.note = 504;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 268) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0173 =====
+// synthetic: true
+// header: NPC - 45 2
+// recovered-from-binary: false
+// body-hash: c2f52645f409
+
+NPC - 45 2
+if (created) {
+  this.id = 173;
+  this.note = 519;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 273) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0178 =====
+// synthetic: true
+// header: NPC - 50 2
+// recovered-from-binary: false
+// body-hash: 0532642ca129
+
+NPC - 50 2
+if (created) {
+  this.id = 178;
+  this.note = 534;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 278) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0183 =====
+// synthetic: true
+// header: NPC - 55 2
+// recovered-from-binary: false
+// body-hash: a11685960aca
+
+NPC - 55 2
+if (created) {
+  this.id = 183;
+  this.note = 549;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 283) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0188 =====
+// synthetic: true
+// header: NPC - 60 2
+// recovered-from-binary: false
+// body-hash: 369e4c3ebaa8
+
+NPC - 60 2
+if (created) {
+  this.id = 188;
+  this.note = 564;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 288) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0193 =====
+// synthetic: true
+// header: NPC - 1 3
+// recovered-from-binary: false
+// body-hash: 954af15ecf5e
+
+NPC - 1 3
+if (created) {
+  this.id = 193;
+  this.note = 579;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 293) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0198 =====
+// synthetic: true
+// header: NPC - 6 3
+// recovered-from-binary: false
+// body-hash: d037c199cf58
+
+NPC - 6 3
+if (created) {
+  this.id = 198;
+  this.note = 594;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 298) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0203 =====
+// synthetic: true
+// header: NPC - 11 3
+// recovered-from-binary: false
+// body-hash: b6be1c385f51
+
+NPC - 11 3
+if (created) {
+  this.id = 203;
+  this.note = 609;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 303) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0208 =====
+// synthetic: true
+// header: NPC - 16 3
+// recovered-from-binary: false
+// body-hash: 8632d756dfd4
+
+NPC - 16 3
+if (created) {
+  this.id = 208;
+  this.note = 624;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 308) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0213 =====
+// synthetic: true
+// header: NPC - 21 3
+// recovered-from-binary: false
+// body-hash: 954e35f5e4e5
+
+NPC - 21 3
+if (created) {
+  this.id = 213;
+  this.note = 639;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 313) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0218 =====
+// synthetic: true
+// header: NPC - 26 3
+// recovered-from-binary: false
+// body-hash: 2857c6f77a64
+
+NPC - 26 3
+if (created) {
+  this.id = 218;
+  this.note = 654;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 318) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0223 =====
+// synthetic: true
+// header: NPC - 31 3
+// recovered-from-binary: false
+// body-hash: b2519930a7f5
+
+NPC - 31 3
+if (created) {
+  this.id = 223;
+  this.note = 669;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 323) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0228 =====
+// synthetic: true
+// header: NPC - 36 3
+// recovered-from-binary: false
+// body-hash: f12f5fdc4857
+
+NPC - 36 3
+if (created) {
+  this.id = 228;
+  this.note = 684;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 328) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0233 =====
+// synthetic: true
+// header: NPC - 41 3
+// recovered-from-binary: false
+// body-hash: 6739a3dcfe64
+
+NPC - 41 3
+if (created) {
+  this.id = 233;
+  this.note = 699;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 333) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0238 =====
+// synthetic: true
+// header: NPC - 46 3
+// recovered-from-binary: false
+// body-hash: 2ea5465dc94f
+
+NPC - 46 3
+if (created) {
+  this.id = 238;
+  this.note = 714;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 338) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0243 =====
+// synthetic: true
+// header: NPC - 51 3
+// recovered-from-binary: false
+// body-hash: 0bc55faa381c
+
+NPC - 51 3
+if (created) {
+  this.id = 243;
+  this.note = 729;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 343) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0248 =====
+// synthetic: true
+// header: NPC - 56 3
+// recovered-from-binary: false
+// body-hash: fc1b8844e819
+
+NPC - 56 3
+if (created) {
+  this.id = 248;
+  this.note = 744;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 348) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0253 =====
+// synthetic: true
+// header: NPC - 61 3
+// recovered-from-binary: false
+// body-hash: 7fe80828e469
+
+NPC - 61 3
+if (created) {
+  this.id = 253;
+  this.note = 759;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 353) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0258 =====
+// synthetic: true
+// header: NPC - 2 4
+// recovered-from-binary: false
+// body-hash: e5999e6299ec
+
+NPC - 2 4
+if (created) {
+  this.id = 258;
+  this.note = 774;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 358) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0263 =====
+// synthetic: true
+// header: NPC - 7 4
+// recovered-from-binary: false
+// body-hash: 35ade3b50f60
+
+NPC - 7 4
+if (created) {
+  this.id = 263;
+  this.note = 789;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 363) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0268 =====
+// synthetic: true
+// header: NPC - 12 4
+// recovered-from-binary: false
+// body-hash: e806c5422de8
+
+NPC - 12 4
+if (created) {
+  this.id = 268;
+  this.note = 804;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 368) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0273 =====
+// synthetic: true
+// header: NPC - 17 4
+// recovered-from-binary: false
+// body-hash: 2122c8572465
+
+NPC - 17 4
+if (created) {
+  this.id = 273;
+  this.note = 819;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 373) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0278 =====
+// synthetic: true
+// header: NPC - 22 4
+// recovered-from-binary: false
+// body-hash: c000bf10d10e
+
+NPC - 22 4
+if (created) {
+  this.id = 278;
+  this.note = 834;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 378) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0283 =====
+// synthetic: true
+// header: NPC - 27 4
+// recovered-from-binary: false
+// body-hash: 9eb72310c025
+
+NPC - 27 4
+if (created) {
+  this.id = 283;
+  this.note = 849;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 383) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0288 =====
+// synthetic: true
+// header: NPC - 32 4
+// recovered-from-binary: false
+// body-hash: 30cf9d5835e0
+
+NPC - 32 4
+if (created) {
+  this.id = 288;
+  this.note = 864;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 388) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0293 =====
+// synthetic: true
+// header: NPC - 37 4
+// recovered-from-binary: false
+// body-hash: 1aa5b78d8387
+
+NPC - 37 4
+if (created) {
+  this.id = 293;
+  this.note = 879;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 393) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0298 =====
+// synthetic: true
+// header: NPC - 42 4
+// recovered-from-binary: false
+// body-hash: ba3c9da25374
+
+NPC - 42 4
+if (created) {
+  this.id = 298;
+  this.note = 894;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 398) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0303 =====
+// synthetic: true
+// header: NPC - 47 4
+// recovered-from-binary: false
+// body-hash: ca66352be3dd
+
+NPC - 47 4
+if (created) {
+  this.id = 303;
+  this.note = 909;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 403) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0308 =====
+// synthetic: true
+// header: NPC - 52 4
+// recovered-from-binary: false
+// body-hash: eeb304b975d7
+
+NPC - 52 4
+if (created) {
+  this.id = 308;
+  this.note = 924;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 408) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0313 =====
+// synthetic: true
+// header: NPC - 57 4
+// recovered-from-binary: false
+// body-hash: 4ec1aba15772
+
+NPC - 57 4
+if (created) {
+  this.id = 313;
+  this.note = 939;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 413) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0318 =====
+// synthetic: true
+// header: NPC - 62 4
+// recovered-from-binary: false
+// body-hash: 85a45ae0b2d0
+
+NPC - 62 4
+if (created) {
+  this.id = 318;
+  this.note = 954;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 418) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0323 =====
+// synthetic: true
+// header: NPC - 3 5
+// recovered-from-binary: false
+// body-hash: b8d08b83b902
+
+NPC - 3 5
+if (created) {
+  this.id = 323;
+  this.note = 969;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 423) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0328 =====
+// synthetic: true
+// header: NPC - 8 5
+// recovered-from-binary: false
+// body-hash: 15d4a468da5c
+
+NPC - 8 5
+if (created) {
+  this.id = 328;
+  this.note = 984;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 428) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0333 =====
+// synthetic: true
+// header: NPC - 13 5
+// recovered-from-binary: false
+// body-hash: d188de850169
+
+NPC - 13 5
+if (created) {
+  this.id = 333;
+  this.note = 999;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 433) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0338 =====
+// synthetic: true
+// header: NPC - 18 5
+// recovered-from-binary: false
+// body-hash: c1d92976bdd0
+
+NPC - 18 5
+if (created) {
+  this.id = 338;
+  this.note = 1014;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 438) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0343 =====
+// synthetic: true
+// header: NPC - 23 5
+// recovered-from-binary: false
+// body-hash: 4e40875e9f3d
+
+NPC - 23 5
+if (created) {
+  this.id = 343;
+  this.note = 1029;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 443) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0348 =====
+// synthetic: true
+// header: NPC - 28 5
+// recovered-from-binary: false
+// body-hash: 9dc0419eb603
+
+NPC - 28 5
+if (created) {
+  this.id = 348;
+  this.note = 1044;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 448) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0353 =====
+// synthetic: true
+// header: NPC - 33 5
+// recovered-from-binary: false
+// body-hash: 382ab0ef5ade
+
+NPC - 33 5
+if (created) {
+  this.id = 353;
+  this.note = 1059;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 453) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0358 =====
+// synthetic: true
+// header: NPC - 38 5
+// recovered-from-binary: false
+// body-hash: 18bb86b2d59a
+
+NPC - 38 5
+if (created) {
+  this.id = 358;
+  this.note = 1074;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 458) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0363 =====
+// synthetic: true
+// header: NPC - 43 5
+// recovered-from-binary: false
+// body-hash: f522cc1b88b6
+
+NPC - 43 5
+if (created) {
+  this.id = 363;
+  this.note = 1089;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 463) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0368 =====
+// synthetic: true
+// header: NPC - 48 5
+// recovered-from-binary: false
+// body-hash: d0e1830a3b33
+
+NPC - 48 5
+if (created) {
+  this.id = 368;
+  this.note = 1104;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 468) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0373 =====
+// synthetic: true
+// header: NPC - 53 5
+// recovered-from-binary: false
+// body-hash: 18ec8d61306f
+
+NPC - 53 5
+if (created) {
+  this.id = 373;
+  this.note = 1119;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 473) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0378 =====
+// synthetic: true
+// header: NPC - 58 5
+// recovered-from-binary: false
+// body-hash: 32384a8c855e
+
+NPC - 58 5
+if (created) {
+  this.id = 378;
+  this.note = 1134;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 478) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0383 =====
+// synthetic: true
+// header: NPC - 63 5
+// recovered-from-binary: false
+// body-hash: f8a8788c26e1
+
+NPC - 63 5
+if (created) {
+  this.id = 383;
+  this.note = 1149;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 483) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0388 =====
+// synthetic: true
+// header: NPC - 4 6
+// recovered-from-binary: false
+// body-hash: 5c649419bdd4
+
+NPC - 4 6
+if (created) {
+  this.id = 388;
+  this.note = 1164;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 488) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0393 =====
+// synthetic: true
+// header: NPC - 9 6
+// recovered-from-binary: false
+// body-hash: 3dbdef949ee5
+
+NPC - 9 6
+if (created) {
+  this.id = 393;
+  this.note = 1179;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 493) {
+    this.note = 0;
+  }
+}
+NPCEND
+
+// ===== synthetic/volume/basic_0398 =====
+// synthetic: true
+// header: NPC - 14 6
+// recovered-from-binary: false
+// body-hash: 523ae8be0a4a
+
+NPC - 14 6
+if (created) {
+  this.id = 398;
+  this.note = 1194;
+}
+if (timeout) {
+  this.note++;
+  if (this.note > 498) {
+    this.note = 0;
+  }
+}
+NPCEND
+

@@ -3,10 +3,14 @@
 //! Run with: cargo test -p seihai-core --test script_stress -- --nocapture
 //! Set `STRESS_ALL=1` to list every script with diagnostics, not just the
 //! first 40.
+//!
+//! Optional private corpus: set `SEIHAI_NPC_SCRIPTS_DIR` to a directory of
+//! the same pack `.txt` format to include extra scripts (for example real
+//! community packs kept outside the tree). Unset skips that directory.
 
 use seihai_core::scripting::engine::{parse, Era};
 use std::fs;
-use std::path::Path;
+use std::path::{Path, PathBuf};
 
 /// A binary level's NPC record starts `x+32, y+32, image#`, the image empty
 /// or a file name. Comment lines (`//#CLIENTSIDE`) are not records.
@@ -101,9 +105,38 @@ fn scripts_in(path: &Path) -> Vec<(String, String)> {
     out
 }
 
+/// Committed fixtures, plus an optional private directory from
+/// `SEIHAI_NPC_SCRIPTS_DIR` when that variable is set and readable.
+fn corpus_dirs() -> Vec<PathBuf> {
+    let mut dirs = vec![Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/fixtures/npc-scripts")];
+    if let Ok(extra) = std::env::var("SEIHAI_NPC_SCRIPTS_DIR") {
+        let path = PathBuf::from(extra);
+        if path.is_dir() {
+            dirs.push(path);
+        }
+    }
+    dirs
+}
+
+fn pack_txt_files(dirs: &[PathBuf]) -> Vec<PathBuf> {
+    let mut files = Vec::new();
+    for dir in dirs {
+        let Ok(entries) = fs::read_dir(dir) else {
+            continue;
+        };
+        for entry in entries.flatten() {
+            let path = entry.path();
+            if path.extension().is_some_and(|e| e == "txt") {
+                files.push(path);
+            }
+        }
+    }
+    files.sort();
+    files
+}
+
 #[test]
 fn parse_all_unique_npc_scripts() {
-    let dir = Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/fixtures/npc-scripts");
     let mut total = 0;
     let mut failed = 0;
     // The same scripts read as a 2.1 or later client reads them.
@@ -111,11 +144,7 @@ fn parse_all_unique_npc_scripts() {
     let mut diags: Vec<(String, String)> = Vec::new();
     // Records split out of binary levels repeat (the same sign NPC many times).
     let mut seen = std::collections::HashSet::new();
-    for entry in fs::read_dir(dir).unwrap() {
-        let path = entry.unwrap().path();
-        if path.extension().is_none_or(|e| e != "txt") {
-            continue;
-        }
+    for path in pack_txt_files(&corpus_dirs()) {
         for (name, body) in scripts_in(&path) {
             if name.contains(".txt#") && !seen.insert(body.clone()) {
                 continue;
@@ -191,14 +220,9 @@ fn parse_all_unique_npc_scripts() {
 #[test]
 fn lower_unique_npc_scripts_to_gs2() {
     use seihai_core::scripting::gs2::compile;
-    let dir = Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/fixtures/npc-scripts");
     let (mut total, mut ok) = (0, 0);
     let mut seen = std::collections::HashSet::new();
-    for entry in fs::read_dir(dir).unwrap() {
-        let path = entry.unwrap().path();
-        if path.extension().is_none_or(|e| e != "txt") {
-            continue;
-        }
+    for path in pack_txt_files(&corpus_dirs()) {
         for (name, body) in scripts_in(&path) {
             if !seen.insert(body.clone()) || !parse(&body, Era::V217).diagnostics.is_empty() {
                 continue;
