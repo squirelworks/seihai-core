@@ -154,9 +154,11 @@ compiler/VM criteria. The remaining native/host coverage boxes stay open.
 - [ ] Release notes per tag in `release-notes/`; tags only with the
       owner's go-ahead. After each tag, move consumers in one round so
       each lock file has one seihai-core.
-- [ ] Public API pass: mark internal modules `pub(crate)`, document each
-      public module, and write down the semver rule consumers rely on
-      (what counts as breaking, as v0.3.0's GANI change did).
+- [ ] Public API pass: mark internal modules `pub(crate)` and document
+      each public module.
+- [x] Document which public API changes require a minor bump before 1.0
+      in [VERSIONING.md](../VERSIONING.md). The [v0.3.0 release notes](../release-notes/v0.3.0.md#breaking-changes)
+      show the GANI migration.
 - [x] `cargo doc` builds without warnings, checked in CI with
       `RUSTDOCFLAGS=-D warnings` (0.6.1). Publishing the docs with each
       release is still open.
