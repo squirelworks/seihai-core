@@ -97,8 +97,8 @@ jobs:
         with:
           ref: ${{ github.event.workflow_run.head_sha || github.sha }}
       - uses: dtolnay/rust-toolchain@stable
-      - run: cargo build --workspace
-      - run: cargo test --workspace --no-fail-fast
+      - run: cargo build --workspace --locked
+      - run: cargo test --workspace --locked --no-fail-fast
 
   release:
     needs: [plan, macos]

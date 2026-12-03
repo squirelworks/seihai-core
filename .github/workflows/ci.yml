@@ -49,17 +49,17 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
         with:
           components: rustfmt, clippy
-      - run: cargo build --workspace $FEATURES
-      - run: cargo test --workspace --no-fail-fast $FEATURES
+      - run: cargo build --workspace --locked $FEATURES
+      - run: cargo test --workspace --locked --no-fail-fast $FEATURES
         # Ready-for-review starts a full run under the existing job names.
         if: github.event_name != 'pull_request' || !github.event.pull_request.draft
       - run: cargo fmt --all -- --check
         if: ${{ !cancelled() }}
-      - run: cargo clippy --workspace --all-targets $FEATURES -- -D warnings
+      - run: cargo clippy --workspace --locked --all-targets $FEATURES -- -D warnings
         if: ${{ !cancelled() }}
       # The docs build without warnings (roadmap Phase 2): Linux checks
       # them without `audio`, Windows with it.
-      - run: cargo doc --no-deps --workspace $FEATURES
+      - run: cargo doc --no-deps --workspace --locked $FEATURES
         if: ${{ !cancelled() }}
         env:
           RUSTDOCFLAGS: -D warnings
