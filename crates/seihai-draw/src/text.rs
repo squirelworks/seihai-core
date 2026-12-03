@@ -81,8 +81,11 @@ fn lines<F: Font>(font: &F, text: &str, style: &TextStyle) -> Vec<String> {
             out.push(para.to_string());
             continue;
         };
-        let mut cur = String::new();
-        for word in para.split(' ') {
+        let body = para.trim_start_matches(' ');
+        let mut words = body.split(' ');
+        let mut cur = para[..para.len() - body.len()].to_string();
+        cur.push_str(words.next().unwrap_or_default());
+        for word in words {
             let candidate = if cur.is_empty() {
                 word.to_string()
             } else {
@@ -374,6 +377,21 @@ mod tests {
         assert!(!red(&buf, 2, 5) && !red(&buf, 9, 5) && !red(&buf, 5, 2));
         // The space draws nothing; the third character is at 21.
         assert!(!red(&buf, 15, 5) && red(&buf, 23, 5));
+    }
+
+    #[test]
+    fn wrapping_preserves_explicit_indentation() {
+        let wrapped = TextStyle {
+            wrap: Some(45),
+            ..style()
+        };
+        assert_eq!(lines(&Boxes, "  aa a\r\n a", &wrapped), ["  aa", "a", " a"]);
+        let narrow = TextStyle {
+            wrap: Some(15),
+            ..style()
+        };
+        assert_eq!(lines(&Boxes, "  aa", &narrow), ["  aa"]);
+        assert_eq!(lines(&Boxes, "aa  b", &narrow), ["aa", "b"]);
     }
 
     #[test]
