@@ -205,15 +205,16 @@ fn tile_layer_count(level: &Level) -> u32 {
 fn layer_board(level: &Level, layer: i32) -> Vec<u16> {
     let empty = if layer == 0 { 0u16 } else { 4095 };
     let mut board = vec![empty; 64 * 64];
-    for run in level.boards.iter().filter(|r| r.layer == layer) {
+    // Match tile lookup and rendering: the first covering run wins.
+    for run in level.boards.iter().rev().filter(|r| r.layer == layer) {
         if !(0..64).contains(&run.y) {
             continue;
         }
-        for (i, t) in run.tiles.iter().enumerate() {
-            let x = run.x + i as i32;
-            if (0..64).contains(&x) {
-                board[run.y as usize * 64 + x as usize] = tile_id(*t) & 0xFFF;
-            }
+        let start = run.x.max(0);
+        let end = run.x.saturating_add(run.width).min(64);
+        for x in start..end {
+            let tile = run.tiles.get((x - run.x) as usize);
+            board[run.y as usize * 64 + x as usize] = tile.map_or(empty, |t| tile_id(*t) & 0xFFF);
         }
     }
     board
@@ -435,6 +436,39 @@ SIGNEND
         assert_eq!(back.chests[0].item, "bombs");
         assert_eq!(back.signs.len(), 1);
         assert_eq!(back.signs[0].text, level.signs[0].text);
+    }
+
+    #[test]
+    fn graal_round_trip_keeps_first_overlapping_nw_board_row() {
+        let level = Level::parse("GLEVNW01\nBOARD 0 0 2 0 ABAC\nBOARD 1 0 2 0 ADAE\n").unwrap();
+        let before = level.tile_ids();
+        assert_eq!(&before[..4], &[1, 2, 4, 0]);
+
+        let written = encode_binary(&level, BinaryLevel::Graal);
+        assert!(written.warnings.is_empty(), "{:?}", written.warnings);
+        assert_eq!(&written.bytes[..8], b"GR-V1.03");
+        let decoded = Level::from_bytes(&written.bytes).unwrap();
+        assert_eq!(decoded.tile_ids(), before);
+    }
+
+    #[test]
+    fn graal_round_trip_honors_declared_nw_board_width() {
+        let level = Level::parse(concat!(
+            "GLEVNW01\n",
+            "BOARD 0 0 1 0 ABAC\nBOARD 1 0 1 0 AD\n",
+            "BOARD 0 1 2 0 AB\nBOARD 1 1 1 0 AD\n",
+            "BOARD 0 2 2 1 AB\nBOARD 1 2 1 1 AD\n",
+        ))
+        .unwrap();
+        assert_eq!(&level.tile_ids()[..2], &[1, 3]);
+        assert_eq!(&level.tile_ids()[64..66], &[1, 0]);
+
+        let written = encode_binary(&level, BinaryLevel::Graal);
+        assert_eq!(&written.bytes[..8], b"GR-V1.05");
+        let decoded = Level::from_bytes(&written.bytes).unwrap();
+        assert_eq!(decoded.tile_ids(), level.tile_ids());
+        assert_eq!(decoded.tile_id_on_layer(1, 0, 2), Some(1));
+        assert_eq!(decoded.tile_id_on_layer(1, 1, 2), None);
     }
 
     #[test]
